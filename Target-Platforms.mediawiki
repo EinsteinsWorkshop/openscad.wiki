@@ -1,9 +1,9 @@
 This is an attempt to enumerate target platforms and what libraries and tools are available. The idea is to structure OpenSCAD dependencies and minimum version requirements of misc libs and tools.
 
-Mac OS X: We build all dependencies ourselves
-MacPorts: Most packages are very recent
-Windows: We build all dependencies ourselves
-Linux-static: FIXME
+* Mac OS X: We build all dependencies ourselves
+* MacPorts: Most packages are very recent
+* Windows: We build all dependencies ourselves
+* Linux-static: FIXME
 
 Linux distributions:
 {|
