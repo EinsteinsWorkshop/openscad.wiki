@@ -1,0 +1,23 @@
+This is an attempt to enumerate target platforms and what libraries and tools are available. The idea is to structure OpenSCAD dependencies and minimum version requirements of misc libs and tools.
+
+{|
+|Component || Mac OS X || Windows
+|-
+|Qt        ||          ||
+|-
+|CGAL      ||          ||
+|-
+|OpenCSG   ||          ||
+|-
+|boost     ||          ||
+|-
+|eigen     ||          ||
+|-
+|gmp       ||          ||
+|-
+|mpfr      ||          ||
+|-
+|glew      ||          ||
+|-
+|}
+
