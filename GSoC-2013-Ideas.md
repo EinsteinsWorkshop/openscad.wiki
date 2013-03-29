@@ -1,0 +1,37 @@
+This is a list of ideas for students tasks for Google Summer of Code 2013:
+
+# Test Framework Improvements
+
+We have a black-box regression-testing framework in place. It includes ca. 700 tests, testing various output from a number of test drivers, including using the OpenSCAD binary itself as a test driver. Most of the tests actually render 3D models into images and do a fuzzy (ImageMagick) image compare to check for regressions. Some tests also look at text-representations of evaluated CSG trees to look for front-end regressions.
+
+Since the test framework was retrofitted into OpenSCAD, there are a number of features not being tested.
+This includes basic language features, function implementations, and probably some modules. In addition, we don't test the various export options, which could be fixed by exporting, re-importing and comparing with the same test results as the non-exported image tests.
+
+# OpenGL framework
+
+The current rendering infrastructure is scattered around with various bits partially belonging to external packages (CGAL, OpenCSG). Also, we're currently using immediate-mode OpenGL in some places. This is suspected to degrade rendering performance of large models. We should rewrite this code, preferably by implementing or using an existing rendering/scenegraph framework. A subgoal of this is to make sure that we're compatible with GLES2, which is important both in terms of WebGL, and because OpenGL drivers on ARM platforms tend to be GLES2-only.
+
+# Web front-end
+
+Work towards separating the front-end and the back-end, to the point where their interfaces are reduced to exchanging evaluated CSG trees and resulting polygon meshes (or image snapshots). This gives us the opportunity to slowly move towards having a web-based UI, removing the need to maintain platform-specific front-end packages.
+
+There are a number of projects out there which have partially implemented the language front-end in JavaScript, mostly under the MIT license, so a large part of this task is to pull together the best among them, structuring the code and hook it up to a unified testing framework.
+
+The actual librarification of OpenSCAD is a heavier task, but I envision the core developers can tackle this while the work is being done on the front-end.
+
+# Language features
+
+There are a number of language feature requests from the community. Many of these could be implemented as isolated features with their own test cases, while some require internal refactoring.
+Examples:
+* Line segments
+* Vector operations (e.g. append)
+
+# SVG import/export
+Today we support DXF import/export for 2D data. SVG is a much more widely used format for this. While exporting is trivial, importing needs to be robust and well tested.
+
+# Persistant caching
+OpenSCAD caches intermediate results in memory (polygon meshes and CGAL objects). The cache keys are hashes on the evaluated CSG trees themselves. We'd like to implement a file-based cache which is persistant over time, as well as having the potential of being shared between users (by making it available online).
+
+# Asynchronous calculation
+Sometimes, it's important to be able to prove near instantaneous previews, while rendering heavier components in the background. We want support for using placeholder objects which are successively replaced by real objects as they finish rendering.
+
