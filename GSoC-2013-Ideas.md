@@ -7,6 +7,8 @@ We have a black-box regression-testing framework in place. It includes ca. 700 t
 Since the test framework was retrofitted into OpenSCAD, there are a number of features not being tested.
 This includes basic language features, function implementations, and probably some modules. In addition, we don't test the various export options, which could be fixed by exporting, re-importing and comparing with the same test results as the non-exported image tests.
 
+A list is maintained at the bottom of https://github.com/openscad/openscad/blob/master/doc/TODO.txt
+
 # OpenGL framework
 
 The current rendering infrastructure is scattered around with various bits partially belonging to external packages (CGAL, OpenCSG). Also, we're currently using immediate-mode OpenGL in some places. This is suspected to degrade rendering performance of large models. We should rewrite this code, preferably by implementing or using an existing rendering/scenegraph framework. A subgoal of this is to make sure that we're compatible with GLES2, which is important both in terms of WebGL, and because OpenGL drivers on ARM platforms tend to be GLES2-only.
@@ -25,6 +27,8 @@ There are a number of language feature requests from the community. Many of thes
 Examples:
 * Line segments
 * Vector operations (e.g. append)
+* Text
+* inset/outset
 
 # SVG import/export
 Today we support DXF import/export for 2D data. SVG is a much more widely used format for this. While exporting is trivial, importing needs to be robust and well tested.
@@ -35,10 +39,16 @@ OpenSCAD caches intermediate results in memory (polygon meshes and CGAL objects)
 # Asynchronous calculation
 Sometimes, it's important to be able to prove near instantaneous previews, while rendering heavier components in the background. We want support for using placeholder objects which are successively replaced by real objects as they finish rendering.
 
-# User interface fixes
+# User interface brushup
 
-There are a number of (mostly relatively trivial) user interface feature requests (our GUI is written in Qt):
+The user interface could need a general brush-up (it's written in Qt).
+While at it, improvements could include
 * Improve code editor (look for external components): indentation, improve syntax and error highlighting, find&replace
+* Improve 3D interaction: better mouse interaction, render grids, better wireframe
+* Add more GUI items to Preferences
+* Rework menus (they're a bit messy)
+
+
 
 # Improve DXF import
 
