@@ -35,3 +35,29 @@ OpenSCAD caches intermediate results in memory (polygon meshes and CGAL objects)
 # Asynchronous calculation
 Sometimes, it's important to be able to prove near instantaneous previews, while rendering heavier components in the background. We want support for using placeholder objects which are successively replaced by real objects as they finish rendering.
 
+# User interface fixes
+
+There are a number of (mostly relatively trivial) user interface feature requests (our GUI is written in Qt):
+* Improve code editor (look for external components): indentation, improve syntax and error highlighting, find&replace
+
+# Improve DXF import
+
+We're importing DXF manually and don't support things like curves/splines.
+To remedy this, we should replace the DXF imported by e.g. DxfLib from RibbonSoft.
+This will require some internal refactoring requiring a lot of knowledge of the internals, but this will be handled by core developers.
+
+# Improve STL import
+
+OpenSCAD fails on border-case STL models. This is typically caused by things like co-incident vertices caused by floating point inaccuracy. To improve this, this is the suggested path:
+* Refactor the internal mesh representation (core developer task)
+* Write some simple mesh-repair methods; e.g. co-indicent vertex removal (look at e.g. MeshLab for typical operators, as well as implementation hints)
+* Look at opportunities for implementing surface optimization techniques (e.g. null-decimation)
+* Extend the mesh representation as needed
+
+# Thingiverse Customizer and Sculpteo customizer support
+
+Both the Thingiverse Customizer and the customizer on sculpteo.com uses OpenSCAD to provide customization front-ends to customers. They do this by adding comments to the OpenSCAD file describing parameters, and automatically generate web GUI's for editing the model parameters.
+
+We want two things:
+* An official way of specifying these parameters (could be based on one or both of the existing approaches)
+* Write a dynamic GUI in OpenSCAD giving an equivalent GUI to the two existing solutions (this could be done in Qt-JavaScript)
