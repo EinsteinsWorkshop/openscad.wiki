@@ -16,6 +16,7 @@ list2 = list[2,4]; // returns [3,1] ```
 
 * Concatenation
    * Using comma as concatenation operator: ``` newlist = lista, listb; ``` 
+   * Use the concatenation operator from the [D programming language](http://dlang.org/arrays.html#array-concatenation)": ``` lista ~= listb;  listc = lista ~ listb; ```
 
 * Declare lists in the same way as ranges
    * ``` list = [2:0.5:4]; // Returns [2,2.5,3,3.5,4] ```
@@ -31,5 +32,4 @@ list2 = double(list); // Returns [0,2,4,6]
 ```
 function a(b) = length(b) > 1 ? ( sin(b[0]) * 5, a(b[1:]) : sin(b[0]) * 5;
 ```
-
 
