@@ -39,4 +39,4 @@ list2 = double(list); // Returns [0,2,4,6]
 ```
 function a(b) = length(b) > 1 ? ( sin(b[0]) * 5, a(b[1:]) : sin(b[0]) * 5;
 ```
-* Random access: ``` list = [0,1,2,3]; list[1] = 4; // Returns [0,4,2,3];
+* Random access: ``` list = [0,1,2,3]; list[1] = 4; // Returns [0,4,2,3];```
