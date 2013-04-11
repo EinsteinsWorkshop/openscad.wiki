@@ -7,4 +7,27 @@ Resources:
 * Vector append in RapCAD: http://www.rapcad.org/2011/09/rapcad-dynamic-arrays/
 
 Ideas:
-* Support a functional list paradigm: cons/car/cdr
+* Functional list paradigm: cons/car/cdr
+* List slicing (extract subset of a list)
+   * Python notation: ``` list[a:b] (a through b-1), list[a:] (a to end), list[:b] (start to b-1), list[:] (entire list) ```
+* Picking indices
+   * ``` list = [5,4,3,2,1,0];
+list2 = list[2,4]; // returns [3,1] ```
+
+* Concatenation
+   * Using comma as concatenation operator: ``` newlist = lista, listb; ``` 
+
+* Declare lists in the same way as ranges
+   * ``` list = [2:0.5:4]; // Returns [2,2.5,3,3.5,4] ```
+
+* Support list comprehensions (map):
+```
+function double(list) = _ * 2;
+list = [0,1,2,3];
+list2 = double(list); // Returns [0,2,4,6]
+```
+
+
+
+
+
