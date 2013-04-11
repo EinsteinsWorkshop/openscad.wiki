@@ -26,8 +26,9 @@ function double(list) = _ * 2;
 list = [0,1,2,3];
 list2 = double(list); // Returns [0,2,4,6]
 ```
-
-
-
+* Advanced recursion example:
+```
+function a(b) = length(b) > 1 ? ( sin(b[0]) * 5, a(b[1:]) : sin(b[0]) * 5;
+```
 
 
