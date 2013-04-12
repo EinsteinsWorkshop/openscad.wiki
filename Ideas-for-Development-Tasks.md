@@ -1,4 +1,4 @@
-This is a list of ideas for students tasks for Google Summer of Code 2013:
+This is a list of ideas for relatively stand-alone development tasks which would be possible to tackle for new developers.
 
 # Test Framework Improvements
 
