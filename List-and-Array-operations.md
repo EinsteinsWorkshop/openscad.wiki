@@ -24,6 +24,7 @@ for (i=[0:10:360]) {
   list ~= [[cos(i)*r, sin(i)*r, 0]];
 }
 ```
+   * Use stack-like push / unshift
 
 * Declare lists in the same way as ranges
    * ``` list = [2:0.5:4]; // Returns [2,2.5,3,3.5,4] ```
@@ -40,3 +41,10 @@ list2 = double(list); // Returns [0,2,4,6]
 function a(b) = length(b) > 1 ? ( sin(b[0]) * 5, a(b[1:]) : sin(b[0]) * 5;
 ```
 * Random access: ``` list = [0,1,2,3]; list[1] = 4; // Returns [0,4,2,3];```
+
+* Iteration over a vector
+```
+   foreach (i=vector) {
+      ...
+   }
+```
