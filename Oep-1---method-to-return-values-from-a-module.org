@@ -24,7 +24,7 @@ module main()
 {
 tube();
  retval([x,y,z],[ax,ay,az]);   
- echo('object top ends at 'x,y,z ' with rotation ax,ay,az ');
+ echo('object tube ends at 'x,y,z ' with rotation' ax,ay,az );
 }
  #+END_EXAMPLE 
 
