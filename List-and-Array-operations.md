@@ -35,6 +35,7 @@ function double(list) = _ * 2;
 list = [0,1,2,3];
 list2 = double(list); // Returns [0,2,4,6]
 ```
+(can already do this `echo([0,1,2,3]*2); // = [0,2,4,6]`
    * Python-inspired syntax: ``` [for i = [a:b] f(i)]; ```
 * Advanced recursion example:
 ```
