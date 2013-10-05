@@ -23,6 +23,9 @@ TODO: We should also create a development support wiki, discussing how to get st
 # New functionality
 
 ## SVG import/export
+Today we support DXF import/export for 2D data. SVG is a much more widely used format for this. While exporting is trivial, importing needs to be robust and well tested.
+
+Difficulty: Pretty straight-forward. The interface would be providing line segments to an internal 2D polygon class
 ## AMF export
 ## OBJ import/export
 
