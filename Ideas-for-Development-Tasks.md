@@ -27,22 +27,6 @@ The actual librarification of OpenSCAD is a heavier task, but I envision the cor
 
 Difficulty: Could be almost pure web dev
 
-# Language features
-
-There are a number of language feature requests from the community. Many of these could be implemented as isolated features with their own test cases, while some require internal refactoring.
-Examples:
-* Line segments
-* Vector operations (e.g. append)
-* Text
-* inset/outset
-
-Difficulty: Core task, needs some experience with OpenSCAD internals
-
-# SVG import/export
-Today we support DXF import/export for 2D data. SVG is a much more widely used format for this. While exporting is trivial, importing needs to be robust and well tested.
-
-Difficulty: Pretty straight-forward. The interface would be providing line segments to an internal 2D polygon class
-
 # Persistant caching
 OpenSCAD caches intermediate results in memory (polygon meshes and CGAL objects). The cache keys are hashes on the evaluated CSG trees themselves. We'd like to implement a file-based cache which is persistant over time, as well as having the potential of being shared between users (by making it available online).
 
