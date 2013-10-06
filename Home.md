@@ -39,4 +39,4 @@ Difficulty: Pretty straight-forward. The interface would be providing line segme
 
 # New GUI Features
 
-## * [[GUI Feedback Loop Helpers]]
+## [[GUI Feedback Loop Helpers]]
