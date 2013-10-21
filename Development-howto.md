@@ -4,6 +4,8 @@ This document is meant to help new developers get started, as well as provide do
 
 # Development Environment
 
+The documentation has some info on this
+
 ### Mac OS X
 ### Linux
 ### Windows
@@ -11,6 +13,8 @@ This document is meant to help new developers get started, as well as provide do
 ## Building binaries for development
 
 ## Test Framework
+
+See testing.txt
 
 # Contributing
 
