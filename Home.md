@@ -3,6 +3,7 @@ This is work in progress. Click the [Pages](_pages) tab to see all pages.
 
 # Overview
 
+* [[Development HOWTO]]
 * [[Ideas for Development Tasks]]
 * Suggestion: [[OpenSCAD Enhancement Proposals]]
 
