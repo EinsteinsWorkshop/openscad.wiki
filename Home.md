@@ -14,6 +14,23 @@ TODO: We should also create a development support wiki, discussing how to get st
 # New Language Features
 
 ## Basic language features
+
+### Generators
+
+OpenSCAD functions are very limited. They basically evaluate one single expression, which does not include e.g. using for loops. Generating lists of content is this pretty hard.
+
+One idea on how to improve this is to implement generator functions. Generators are well-known constructs in language like e.g. Python. Together with support for generator, other list comprehension functions could be implemented (map, reduce, filter).
+
+Syntax needs to be discussed.
+One random suggestion:
+```
+list=[10,20,30,40,50];
+function(list) = for (item=list) yield sin(item);
+
+newlist = function(list); // returns [0.17364817766693033, 0.3420201433256687, 0.49999999999999994, 0.6427876096865393, 0.766044443118978]
+```
+..or more terse, e.g.: ```function(list) = [sin(item) for item in list];```
+
 ### [[List and Array operations]]
 
 ### Multi-color support (for 3D printing)
