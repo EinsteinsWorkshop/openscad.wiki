@@ -59,7 +59,11 @@ Difficulty: Pretty straight-forward. The interface would be providing line segme
 
 ## [[GUI Feedback Loop Helpers]]
 
-# Infrastructure/Refactoring opportunities
+# Infrastructure/Refactoring/Optimization opportunities
+
+## No implicit union
+
+See https://github.com/openscad/openscad/issues/350
 
 ## OpenGL framework
 
