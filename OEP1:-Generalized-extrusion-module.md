@@ -5,6 +5,34 @@
 * Allow extrusion along a path
 * Make use of functions to describe the behavior
 
+# API
+
+This lists the API shown in the examples. That needs to be amended to be more flexible regarding the specification of transformations.
+
+```
+loft() {
+    ... 2d child nodes ...
+}
+```
+
+Parameters
+
+```
+  height   - height of the extrusion in case no path is used
+  slices   - number of steps to call the functions
+  path     - f(x) = [X-Coordinate(x), Y-Coordinate(x), Z-Coordinate(x)]
+  rotate   - f(x) = double
+  scale_x  - f(x) = double
+  scale_y  - f(x) = double
+  offset_x - f(x) = double
+  offset_y = f(x) = double
+```
+Functions are called _slices_ times with equidistant values of the closed interval [0, 1].
+
+_path_ produces points in 3d space to be used as anchor points for the shape.
+
+The other functions return a double value that is applied in 2d space for each segment of the extrusion.
+
 # Discussion
 
 ## How to integrate the functions
