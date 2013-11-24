@@ -5,7 +5,7 @@
 * Allow extrusion along a path
 * Make use of functions to describe the behavior
 
-# API
+# API (see discussion below)
 
 This lists the API shown in the examples. That needs to be amended to be more flexible regarding the specification of transformations.
 
@@ -34,6 +34,39 @@ _path_ produces points in 3d space to be used as anchor points for the shape.
 The other functions return a double value that is applied in 2d space for each segment of the extrusion.
 
 # Discussion
+
+## How to make the API general
+
+Add a transformation() type node? That could even specify the range, or variable?
+```
+    transformation(function = "func3", variable = "x", range = [0:0.1:1]);
+```
+
+Require the shape to be the first node, all other nodes are transformation nodes?
+```
+loft() {
+    union() {
+        ... 2d child nodes ...
+    }
+    transformation(function = "func1");
+    transformation(function = "func2");
+    transformation(function = "func3");
+}
+```
+
+Put the transformation into the tree?
+
+```
+loft() {
+    transformation(function = "func1") {
+        transformation(function = "func2") {
+            ... 2d child nodes ...
+        }
+    }
+}
+```
+
+Other ideas?...
 
 ## How to integrate the functions
 
