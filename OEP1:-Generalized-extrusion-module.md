@@ -67,6 +67,8 @@ loft() {
 
 Other ideas?...
 
+* Add a _matrix_ parameter (or _matrix2D_ and _matrix3D_) which can take functions as matrix elements.
+
 ## How to integrate the functions
 
 The examples below show the functions as parameters to the loft() module. This is not very flexible and also does not allow to give a specific order for transformations.
