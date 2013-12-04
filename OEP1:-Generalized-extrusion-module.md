@@ -18,18 +18,17 @@ loft() {
 Parameters
 
 ```
-  height   - height of the extrusion in case no path is used
-  slices   - number of steps to call the functions
-  path     - f(t) = [X-Coordinate(t), Y-Coordinate(t), Z-Coordinate(t)]
-  rotate   - f(t) = double
-  scale_x  - f(t) = double
-  scale_y  - f(t) = double
-  offset_x - f(t) = double
-  offset_y = f(t) = double
+  height    - height of the extrusion in case no path is used
+  slices    - number of steps to call the functions
+  path      - f(t) = [X-Coordinate(t), Y-Coordinate(t), Z-Coordinate(t)]
+  rotate    - f(t) = double
+  scale     - f(t) = [X-Scale(t), Y-Scale(t)]
+  translate - f(t) = [X-Shift(t), Y-Shift(t)]
 ```
 Functions are called _slices_ times with equidistant values of the closed interval [0, 1].
 
 _path_ produces points in 3d space to be used as anchor points for the shape.
+_scale_ and _translate_ produce 2d values to be used for scaling and translation respectively.
 
 The other functions return a double value that is applied in 2d space for each segment of the extrusion.
 
