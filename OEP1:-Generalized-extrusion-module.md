@@ -28,7 +28,7 @@ Parameters
 Functions are called _slices_ times with equidistant values of the closed interval [0, 1].
 
 _scale_ produces 2d values for scaling in X and Y directions (default [1,1])  
-_translate_ produces 2d values for translation either before or after scaling (default [0,0]).
+_translate_ produces 2d values for translation either before or after scaling (default [0,0]).  
 _path_ produces points in 3d space to be used as anchor points for the shape (default to linear path along Z axis).  
 _rotate_ produces angles in 3d space to be used for rotating the shape after being placed on the path (default to face the next point in the path, rotated _sensibly_).  
 
