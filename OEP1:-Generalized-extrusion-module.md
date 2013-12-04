@@ -14,7 +14,7 @@ loft() {
     ... 2d child nodes ...
 }
 ```
-Parameters
+## Parameters
 
 ```
 height   - height of the extrusion in case no path is used
