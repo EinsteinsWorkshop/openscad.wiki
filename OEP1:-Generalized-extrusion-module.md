@@ -20,17 +20,17 @@ Parameters
 ```
   height    - height of the extrusion in case no path is used
   slices    - number of steps to call the functions
-  path      - f(t) = [X-Coordinate(t), Y-Coordinate(t), Z-Coordinate(t)]
-  rotate    - f(t) = double
   scale     - f(t) = [X-Scale(t), Y-Scale(t)]
+  path      - f(t) = [X-Coordinate(t), Y-Coordinate(t), Z-Coordinate(t)]
+  rotate    - f(t) = [X-Rotation(t), Y-Rotation(t), Z-Rotation(t)]
   translate - f(t) = [X-Shift(t), Y-Shift(t)]
 ```
 Functions are called _slices_ times with equidistant values of the closed interval [0, 1].
 
-_path_ produces points in 3d space to be used as anchor points for the shape.
-_scale_ and _translate_ produce 2d values to be used for scaling and translation respectively.
-
-The other functions return a double value that is applied in 2d space for each segment of the extrusion.
+_scale_ produces 2d values for scaling in X and Y directions (default [1,1])  
+_translate_ produces 2d values for translation either before or after scaling (default [0,0]).
+_path_ produces points in 3d space to be used as anchor points for the shape (default to linear path along Z axis).  
+_rotate_ produces angles in 3d space to be used for rotating the shape after being placed on the path (default to face the next point in the path, rotated _sensibly_).  
 
 # Discussion
 
