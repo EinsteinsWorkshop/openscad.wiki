@@ -1,0 +1,14 @@
+* OpenSCAD library for nuts and bolts
+    * by Johannes Kneer (https://github.com/JohK)
+    * [GPL]
+    * https://github.com/JohK/nutsnbolts
+
+* A collection of fillet primitives for openscad
+    * by Joshua Holbrook (https://github.com/jesusabdullah)
+    * [No licence specified]
+    * https://github.com/jesusabdullah/openscad-fillets/
+
+* Shape library
+    * by rzweije (http://www.thingiverse.com/rzweije/designs)
+    * [CC-BY-SA]
+    * http://www.thingiverse.com/thing:212041/
