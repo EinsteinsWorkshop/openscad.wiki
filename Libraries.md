@@ -17,3 +17,8 @@
   * by jgrisolia (http://www.thingiverse.com/jgrisolia/designs)
   * [CC-BY-SA]
   * http://www.thingiverse.com/thing:210542
+
+* Spiral Module Library
+  * by Jonathan Hart (http://www.thingiverse.com/jwhart1/designs)
+  * [CC-BY-SA]
+  * http://www.thingiverse.com/thing:202493
