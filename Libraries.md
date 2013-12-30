@@ -22,3 +22,8 @@
   * by Jonathan Hart (http://www.thingiverse.com/jwhart1/designs)
   * [CC-BY-SA]
   * http://www.thingiverse.com/thing:202493
+
+* Chamfers and rounded wedge for openscad
+  * by Jean Luc Peurière (http://www.thingiverse.com/alj_rprp/designs)
+  * [GPL]
+  * http://www.thingiverse.com/thing:195962
