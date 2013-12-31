@@ -27,3 +27,8 @@
   * by Jean Luc Peurière (http://www.thingiverse.com/alj_rprp/designs)
   * [GPL]
   * http://www.thingiverse.com/thing:195962
+
+* U-Joint Library
+  * by celer (http://www.thingiverse.com/celer/designs)
+  * [CC-BY]
+  * http://www.thingiverse.com/thing:125939
