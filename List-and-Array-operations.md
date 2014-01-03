@@ -4,7 +4,7 @@ Issues:
 * [#201 - Feature request: Vector append](https://github.com/openscad/openscad/issues/201)
 
 Resources:
-* Vector append in RapCAD: http://www.rapcad.org/2011/09/rapcad-dynamic-arrays/
+* Vector append in RapCAD: http://www.gilesbathgate.com/2011/09/rapcad-dynamic-arrays/
 
 Ideas:
 * Functional list paradigm: cons/car/cdr
