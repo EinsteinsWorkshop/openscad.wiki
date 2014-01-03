@@ -33,7 +33,7 @@
   * [CC-BY]
   * http://www.thingiverse.com/thing:125939
 
-* tracklib: OpenSCAD library for rendering toy train parts
+* tracklib: OpenSCAD library for rendering toy train parts -> https://github.com/dotscad/dotscad
   * by Chris (http://www.thingiverse.com/ex-nerd/designs)
   * [CC-BY-SA]
   * http://www.thingiverse.com/thing:216915
