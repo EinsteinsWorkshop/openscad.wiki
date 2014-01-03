@@ -32,3 +32,9 @@
   * by celer (http://www.thingiverse.com/celer/designs)
   * [CC-BY]
   * http://www.thingiverse.com/thing:125939
+
+* tracklib: OpenSCAD library for rendering toy train parts
+  * by Chris (http://www.thingiverse.com/ex-nerd/designs)
+  * [CC-BY-SA]
+  * http://www.thingiverse.com/thing:216915
+ 
