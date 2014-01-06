@@ -38,3 +38,7 @@
   * [CC-BY-SA]
   * http://www.thingiverse.com/thing:216915
  
+* Bezier Library for OpenScad
+  * by Chad Kirby (http://www.thingiverse.com/ckirby/designs)
+  * [BSD License]
+  * http://www.thingiverse.com/thing:86713
