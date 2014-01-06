@@ -1,3 +1,5 @@
+* OpenSCAD libraries on Thingiverse: http://www.thingiverse.com/openscad/collections/libraries
+
 * OpenSCAD library for nuts and bolts
   * by Johannes Kneer (https://github.com/JohK)
   * [GPL]
