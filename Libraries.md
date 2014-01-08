@@ -45,6 +45,6 @@
   * [BSD License]
   * http://www.thingiverse.com/thing:86713
 
-* Morphology -> https://github.com/OskarLinde/scad-utils
+* Morphology and mirror -> https://github.com/OskarLinde/scad-utils
   * By Oscar Linde
   * [BSD License]
