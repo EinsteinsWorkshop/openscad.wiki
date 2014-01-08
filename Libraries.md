@@ -44,3 +44,7 @@
   * by Chad Kirby (http://www.thingiverse.com/ckirby/designs)
   * [BSD License]
   * http://www.thingiverse.com/thing:86713
+
+* Morphology -> https://github.com/OskarLinde/scad-utils
+  * By Oscar Linde
+  * [BSD License]
