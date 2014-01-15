@@ -15,6 +15,12 @@ TODO: We should also create a development support wiki, discussing how to get st
 
 ## Basic language features
 
+### More general extrusion module
+
+Implement something inspired by lofting
+
+http://piratepad.net/LLU3j8QIJh
+
 ### List Comprehensions
 
 OpenSCAD functions are very limited. They basically evaluate one single expression, which does not include e.g. using for loops. Generating lists of content is this pretty hard.
