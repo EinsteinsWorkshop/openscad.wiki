@@ -21,6 +21,8 @@ Implement something inspired by lofting
 
 http://piratepad.net/LLU3j8QIJh
 
+Look at e.g. Mathematica's ParametricPlot3D function for inspiration.
+
 ### List Comprehensions
 
 OpenSCAD functions are very limited. They basically evaluate one single expression, which does not include e.g. using for loops. Generating lists of content is this pretty hard.
