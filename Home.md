@@ -15,13 +15,7 @@ TODO: We should also create a development support wiki, discussing how to get st
 
 ## Basic language features
 
-### More general extrusion module
-
-Implement something inspired by lofting
-
-http://piratepad.net/LLU3j8QIJh
-
-Look at e.g. Mathematica's ParametricPlot3D function for inspiration.
+### [Generalized Extrusion Module](OEP1:-Generalized-extrusion-module)
 
 ### List Comprehensions
 
