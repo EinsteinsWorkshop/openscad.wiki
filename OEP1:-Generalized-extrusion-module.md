@@ -36,6 +36,12 @@ The other functions return a double value that is applied in 2d space for each s
 
 # Discussion
 
+## Ideas
+
+http://piratepad.net/LLU3j8QIJh
+
+Look at e.g. Mathematica's ParametricPlot3D function for inspiration.
+
 ## How to make the API general
 
 Add a transformation() type node? That could even specify the range, or variable?
@@ -142,4 +148,3 @@ function rotate(t) = PI * pow((1 - t), 3);
 loft(path="path", scale_x = "drop", scale_y="drop", rotate="rotate", slices=100) circle(r = 1, $fn = 12);
 ```
 ![loft-5](https://gist.github.com/t-paul/7171783/raw/761a2219e29e4f0ce44dd0ad0d7d44a879652946/loft-5.png)
-
