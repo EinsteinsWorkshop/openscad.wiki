@@ -10,8 +10,8 @@
 This lists the API shown in the examples. That needs to be amended to be more flexible regarding the specification of transformations. The working name for the module is ```loft()```, but it could just as well be ```extrude()``` or any other suitable names.
 
 ```
-loft() {
-    ... 2d child nodes ...
+loft(<parameters>) {
+    <2d child nodes>
 }
 ```
 ## Parameters
