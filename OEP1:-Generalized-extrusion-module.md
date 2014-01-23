@@ -16,23 +16,41 @@ loft(<parameters>) {
 ```
 ## Parameters
 
-```
-height   - height of the extrusion in case no path is used
-slices   - number of steps to call the functions
-path     - f(t) = [X-Coordinate(t), Y-Coordinate(t), Z-Coordinate(t)]
-rotate   - f(t) = double
-scale_x  - f(t) = double
-scale_y  - f(t) = double
-offset_x - f(t) = double
-offset_y = f(t) = double
-```
+### height   - height of the extrusion in case no path is used
+### path - extrusion path
 
-Functions are called slices times with equidistant values of the closed interval [0, 1].
+Two options:
+
+1. f(t) = [X-Coordinate(t), Y-Coordinate(t), Z-Coordinate(t)]
+  The given function will be called with a single argument ranging from 0.0-1.0. The function should return a 3D coordinate.
+2. list of coordinates
+
+### slices - number of steps to call the functions
+
+If a list of coordinates was given for path, this might be redundant.
+
+### rotate - 2D rotation
+
+* f(t) = double
+
+Same as twist in today's linear_extrude(), but can be given as a function similar to the path parameter.
+The function will be called with a single argument from 0.0-1.0 and return a value in degrees rotation of the base 2D shape around the origin.
+
+### scale - 2D scale 
+
+
+* f(t) = [double,double]
+
+Same as scale in today's linear_extrude(), but can be given as a function similar to the path parameter.
+The function will be called with a single argument from 0.0-1.0 and return a value describing a scale factor of the base 2D shape. If the function returns a 2D vector, the X- and Y- axes will be scaled separately.
+
+### offset - 2D translation
+
+* f(t) = [double,double]
+
+The function will be called with a single argument from 0.0-1.0 and return a 2D vector describing an offset  of the base 2D shape from its origin.
 
 _path_ produces points in 3d space to be used as anchor points for the shape.
-
-The other functions return a double value that is applied in 2d space for each segment of the extrusion.
-
 
 # Discussion
 
