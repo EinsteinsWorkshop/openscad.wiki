@@ -25,6 +25,8 @@ Two options:
   The given function will be called with a single argument ranging from 0.0-1.0. The function should return a 3D coordinate.
 2. list of coordinates
 
+This produces points in 3d space to be used as anchor points for the shape.
+
 ### slices - number of steps to call the functions
 
 If a list of coordinates was given for path, this might be redundant.
@@ -49,8 +51,6 @@ The function will be called with a single argument from 0.0-1.0 and return a val
 * f(t) = [double,double]
 
 The function will be called with a single argument from 0.0-1.0 and return a 2D vector describing an offset  of the base 2D shape from its origin.
-
-_path_ produces points in 3d space to be used as anchor points for the shape.
 
 # Discussion
 
