@@ -33,22 +33,30 @@ If a list of coordinates was given for path, this might be redundant.
 
 ### rotate - 2D rotation
 
-* f(t) = double
+Three alternatives:
+
+1. f(t) = Rotation(t)
+2. f(t) = [X-Rotation(t), Y-Rotation(t), Z-Rotation(t)]
+3. List of rotations
 
 Same as twist in today's linear_extrude(), but can be given as a function similar to the path parameter.
-The function will be called with a single argument from 0.0-1.0 and return a value in degrees rotation of the base 2D shape around the origin.
+The function will be called with a single argument from 0.0-1.0 and return a value in degrees rotation of the base 2D shape around the origin. The alternative form would specify a 3D transform as replacement for the default behavior which is to orient the shape to point in the direction of the next point in the path.
 
 ### scale - 2D scale 
 
+Two variants:
 
-* f(t) = [double,double]
+1. f(t) = Scale(t)
+2. f(t) = [X-Scale(t), Y-Scale(t)]
+3. List of scale factors
 
 Same as scale in today's linear_extrude(), but can be given as a function similar to the path parameter.
 The function will be called with a single argument from 0.0-1.0 and return a value describing a scale factor of the base 2D shape. If the function returns a 2D vector, the X- and Y- axes will be scaled separately.
 
 ### offset - 2D translation
 
-* f(t) = [double,double]
+* f(t) = [X-Offset(t), Y-Offset(t)]
+3. List of offsets
 
 The function will be called with a single argument from 0.0-1.0 and return a 2D vector describing an offset  of the base 2D shape from its origin.
 
@@ -59,6 +67,12 @@ The function will be called with a single argument from 0.0-1.0 and return a 2D 
 http://piratepad.net/LLU3j8QIJh
 
 Look at e.g. Mathematica's ParametricPlot3D function for inspiration.
+
+## How to bind the function
+
+The examples show functions specified as strings. This assumes that functions are looked up in the scope where loft() is instantiated. This way of binding functions cause some challenges wrt. caching of nodes, as we can no longer look at the expanded representation of a module instantiation and deduct how to render it.
+
+Another option is to allow binding a function reference to a parameter value, or more generally, to a variable. This would also make it possible to pass functions as parameter to modules. To do this properly requires some thinking. The main issue right now appears to be that functions, modules and variables live in separate namespaces. This causes ambiguous lookup when a name could resolve both to a function and to a parameter holding a function reference. Perhaps we need to deprecate the possibility of functions, modules and variables having the same name.
 
 ## How to make the API general
 
@@ -94,23 +108,7 @@ loft() {
 Other ideas?...
 
 * Add a _matrix_ parameter (or _matrix2D_ and _matrix3D_) which can take functions as matrix elements.
-
-David Eccles' suggested parameter modifications:
-
-```
-  height    - height of the extrusion in case no path is used
-  slices    - number of steps to call the functions
-  scale     - f(t) = [X-Scale(t), Y-Scale(t)]
-  path      - f(t) = [X-Coordinate(t), Y-Coordinate(t), Z-Coordinate(t)]
-  rotate    - f(t) = [X-Rotation(t), Y-Rotation(t), Z-Rotation(t)]
-  translate - f(t) = [X-Shift(t), Y-Shift(t)]
-```
-Functions are called _slices_ times with equidistant values of the closed interval [0, 1].
-
-_scale_ produces 2d values for scaling in X and Y directions (default [1,1])  
-_translate_ produces 2d values for translation either before or after scaling (default [0,0]).  
-_path_ produces points in 3d space to be used as anchor points for the shape (default to linear path along Z axis).  
-_rotate_ produces angles in 3d space to be used for rotating the shape after being placed on the path (default to face the next point in the path, rotated _sensibly_).
+* Allow less mathematical ways of building extrusions by specifying a list of shapes, points and transforms to describe a turtle-graphics-like environment.
 
 ## How to integrate the functions
 
