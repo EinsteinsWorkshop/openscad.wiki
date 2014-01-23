@@ -7,7 +7,7 @@
 
 # API (see discussion below)
 
-This lists the API shown in the examples. That needs to be amended to be more flexible regarding the specification of transformations.
+This lists the API shown in the examples. That needs to be amended to be more flexible regarding the specification of transformations. The working name for the module is ```loft()```, but it could just as well be ```extrude()``` or any other suitable names.
 
 ```
 loft() {
