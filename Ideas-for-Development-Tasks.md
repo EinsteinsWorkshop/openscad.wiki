@@ -2,16 +2,6 @@ This is a list of ideas for relatively stand-alone development tasks which would
 
 See also [[Ideas:-GSoC-2014]]
 
-# Web front-end
-
-Work towards separating the front-end and the back-end, to the point where their interfaces are reduced to exchanging evaluated CSG trees and resulting polygon meshes (or image snapshots). This gives us the opportunity to slowly move towards having a web-based UI, removing the need to maintain platform-specific front-end packages.
-
-There are a number of projects out there which have partially implemented the language front-end in JavaScript, mostly under the MIT license, so a large part of this task is to pull together the best among them, structuring the code and hook it up to a unified testing framework.
-
-The actual librarification of OpenSCAD is a heavier task, but I envision the core developers can tackle this while the work is being done on the front-end.
-
-Difficulty: Could be almost pure web dev
-
 # Asynchronous calculation
 
 Sometimes, it's important to be able to prove near instantaneous previews, while rendering heavier components in the background. We want support for using placeholder objects which are successively replaced by real objects as they finish rendering.
