@@ -43,6 +43,12 @@ The current rendering infrastructure is scattered around with various bits parti
 
 Difficulty: Must know OpenGL and C++, should like to refactor code (but we could split tasks by core developers doing refactoring in parallel)
 
+Further functionality which could be enabled by this:
+
+* GUI object inspection (e.g. highlight bbox, size of imported STLs)
+* Pick object in 3D window and highlighting in the code
+* Pick object in the code and highlight in the 3D window
+
 # Persistant caching
 OpenSCAD caches intermediate results in memory (polygon meshes and CGAL objects). The cache keys are hashes on the evaluated CSG trees themselves. We'd like to implement a file-based cache which is persistant over time, as well as having the potential of being shared between users (by making it available online).
 
