@@ -39,7 +39,7 @@ newlist = function(list); // returns [0.17364817766693033, 0.3420201433256687, 0
 
 * Make it easy to model and export multi-color designs.
 * Evaluate and export all colors in one operation
-* Export as XMF, obj, or some way of packing STL (look at how 3D slicer SW handles this)
+* Export as AMF, obj, or some way of packing STL (look at how 3D slicer SW handles this)
 * Introduce a new module for specifying this (```material```?)
 * Make it possible to create multi-color models without having to create separate, explicit, separate geometries. This could be difficult - needs examples!
 
