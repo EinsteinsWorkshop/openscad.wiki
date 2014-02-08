@@ -12,11 +12,6 @@ The actual librarification of OpenSCAD is a heavier task, but I envision the cor
 
 Difficulty: Could be almost pure web dev
 
-# Persistant caching
-OpenSCAD caches intermediate results in memory (polygon meshes and CGAL objects). The cache keys are hashes on the evaluated CSG trees themselves. We'd like to implement a file-based cache which is persistant over time, as well as having the potential of being shared between users (by making it available online).
-
-Difficulty: Medium. Caches are relatively well handled internally, so a similar interface could be used.
-
 # Asynchronous calculation
 
 Sometimes, it's important to be able to prove near instantaneous previews, while rendering heavier components in the background. We want support for using placeholder objects which are successively replaced by real objects as they finish rendering.
