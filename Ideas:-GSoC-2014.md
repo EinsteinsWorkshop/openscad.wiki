@@ -37,6 +37,17 @@ Note that Thingiverse Customizer is probably based on CloudSCAD (https://github.
 
 Difficulty: Easy-to-Medium. Qt-knowledge is a plus.
 
+# User interface brushup
+
+The user interface could need a general brush-up (it's written in Qt).
+While at it, improvements could include
+* Improve code editor (look for external components): indentation, improve syntax and error highlighting, find&replace
+* Improve 3D interaction: better mouse interaction, render grids, better wireframe
+* Add more GUI items to Preferences
+* Rework menus (they're a bit messy)
+
+Difficulty: Relatively easy - especially if there is already Qt experience.
+
 # OpenGL framework
 
 The current rendering infrastructure is scattered around with various bits partially belonging to external packages (CGAL, OpenCSG). Also, we're currently using immediate-mode OpenGL in some places. This is suspected to degrade rendering performance of large models. We should rewrite this code, preferably by implementing or using an existing rendering/scenegraph framework. A subgoal of this is to make sure that we're compatible with GLES2, which is important both in terms of WebGL, and because OpenGL drivers on ARM platforms tend to be GLES2-only.
