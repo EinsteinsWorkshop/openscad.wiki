@@ -1,15 +1,6 @@
 This is a list of ideas for relatively stand-alone development tasks which would be possible to tackle for new developers.
 
-# Test Framework Improvements
-
-We have a black-box regression-testing framework in place. It includes ca. 700 tests, testing various output from a number of test drivers, including using the OpenSCAD binary itself as a test driver. Most of the tests actually render 3D models into images and do a fuzzy (ImageMagick) image compare to check for regressions. Some tests also look at text-representations of evaluated CSG trees to look for front-end regressions.
-
-Since the test framework was retrofitted into OpenSCAD, there are a number of features not being tested.
-This includes basic language features, function implementations, and probably some modules. In addition, we don't test the various export options, which could be fixed by exporting, re-importing and comparing with the same test results as the non-exported image tests.
-
-A list is maintained at the bottom of https://github.com/openscad/openscad/blob/master/doc/TODO.txt
-
-Difficulty: Easy to get started (no C++ needed), next level would include writing C++ test drivers, and then cmake/ctest/python to handle the test framework
+See also [[Ideas:-GSoC-2014]]
 
 # OpenGL framework
 
@@ -91,5 +82,4 @@ Suggesions:
 Once issues reported by users are being fixed, we can push out snapshot binaries daily, to provide users with the opportunity to test and give feedback on fixes. This would be a very nice positive feedback loop for students.
 
 Difficulty: Easy to get started, can scale to any difficulty as wanted
-
 
