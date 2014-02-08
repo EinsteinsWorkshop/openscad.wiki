@@ -67,12 +67,4 @@ Difficulty: Pretty straight-forward. The interface would be providing line segme
 
 See https://github.com/openscad/openscad/issues/350
 
-## OpenGL framework
-
-The current rendering infrastructure is scattered around with various bits partially belonging to external packages (CGAL, OpenCSG). Also, we're currently using immediate-mode OpenGL in some places. This is suspected to degrade rendering performance of large models. We should rewrite this code, preferably by implementing or using an existing rendering/scenegraph framework. A subgoal of this is to make sure that we're compatible with GLES2, which is important both in terms of WebGL, and because OpenGL drivers on ARM platforms tend to be GLES2-only.
-
-Functionality which can be based on this:
-* GUI object inspection (e.g. highlight bbox, size of imported STLs)
-* GUI object picking and highlighting in code
-
-Difficulty: Must know OpenGL and C++, should like to refactor code (but we could split tasks by core developers doing refactoring in parallel)
+## [[Ideas:-GSoC-2014#wiki-opengl-framework]]
