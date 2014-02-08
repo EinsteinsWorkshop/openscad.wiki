@@ -54,4 +54,6 @@ OpenSCAD caches intermediate results in memory (polygon meshes and CGAL objects)
 
 Difficulty: Medium. Caches are relatively well handled internally, so a similar interface could be used.
 
-# Multi-threaded CGAL library (https://github.com/openscad/openscad/issues/391)
+# Multi-threaded CGAL library
+
+See https://github.com/openscad/openscad/issues/391
