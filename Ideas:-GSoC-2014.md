@@ -1,5 +1,19 @@
 This is a list of ideas for student tasks for Google Summer of Code 2014.
 
+# Issues
+
+There are a lot of open issues with very varying difficulty and time needed to solve.
+It would be very helpful and also very educational to spend some time managing issues.
+
+Suggesions:
+* Device a scheme to categorize issues making it easier to choose tasks.
+* Handle incoming issues and communicate with reporters to be able to categorize issues to the point where it's possible to fix it without further communication.
+* Select issues with suitable difficulties and fix them.
+
+Once issues reported by users are being fixed, we can push out snapshot binaries daily, to provide users with the opportunity to test and give feedback on fixes. This would be a very nice positive feedback loop for students.
+
+Difficulty: Easy to get started, can scale to any difficulty as wanted
+
 # Test Framework Improvements
 
 We have a black-box regression-testing framework in place. It includes ca. 700 tests, testing various output from a number of test drivers, including using the OpenSCAD binary itself as a test driver. Most of the tests actually render 3D models into images and do a fuzzy (ImageMagick) image compare to check for regressions. Some tests also look at text-representations of evaluated CSG trees to look for front-end regressions.
