@@ -46,7 +46,7 @@ newlist = function(list); // returns [0.17364817766693033, 0.3420201433256687, 0
 ## Geometry features
 ### Line and point geometries
 ### Text primitives (https://github.com/openscad/openscad/pull/633)
-### Polygon/polyhedron offset
+### Polygon/polyhedron offset (https://github.com/openscad/openscad/issues/483)
 
 # New functionality
 
