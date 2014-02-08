@@ -64,8 +64,6 @@ Work towards separating the front-end and the back-end, to the point where their
 
 There are a number of projects out there which have partially implemented the language front-end in JavaScript, mostly under the MIT license, so a large part of this task is to pull together the best among them, structuring the code and hook it up to a unified testing framework.
 
-The actual librarification of OpenSCAD is a heavier task, but I envision the core developers can tackle this while the work is being done on the front-end.
-
-Suggestion: Use node.js to help glue together server and client parts.
+Suggestion: Use node.js to help glue together server and client parts and start off spawning OpenSCAD processes from node.js. We can then gradually work towards librarification of OpenSCAD, which the core developers can tackle this while the work is being done on the front-end.
 
 Difficulty: Could be almost pure web dev, but requires some software architecture experience
