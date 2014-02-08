@@ -59,27 +59,4 @@ OpenSCAD fails on border-case STL models. This is typically caused by things lik
 
 Difficulty: Medium, but could be relatively isolated once the refactoring is in place
 
-# Thingiverse Customizer and Sculpteo customizer support
-
-Both the Thingiverse Customizer and the customizer on sculpteo.com uses OpenSCAD to provide customization front-ends to customers. They do this by adding comments to the OpenSCAD file describing parameters, and automatically generate web GUI's for editing the model parameters.
-
-We want two things:
-* An official way of specifying these parameters (could be based on one or both of the existing approaches)
-* Write a dynamic GUI in OpenSCAD giving an equivalent GUI to the two existing solutions (this could be done in Qt-JavaScript, or pure html using a web view)
-
-Difficulty: Easy-to-Medium. Qt-knowledge is a plus.
-
-# Issues
-
-There are a lot of open issues with very varying difficulty and time needed to solve.
-It would be very helpful and also very educational to be an issue handler.
-
-Suggesions:
-* Device a scheme to categorize issues making it easier to choose tasks.
-* Handle incoming issues and communicate with reporters to be able to categorize issues to the point where it's possible to fix it without further communication.
-* Select issues with suitable difficulties and fix them.
-
-Once issues reported by users are being fixed, we can push out snapshot binaries daily, to provide users with the opportunity to test and give feedback on fixes. This would be a very nice positive feedback loop for students.
-
-Difficulty: Easy to get started, can scale to any difficulty as wanted
 
