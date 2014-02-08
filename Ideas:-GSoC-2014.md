@@ -1,6 +1,6 @@
 This is a list of ideas for student tasks for Google Summer of Code 2014.
 
-# Issues
+# Issue Management
 
 There are a lot of open issues with very varying difficulty and time needed to solve.
 It would be very helpful and also very educational to spend some time managing issues.
