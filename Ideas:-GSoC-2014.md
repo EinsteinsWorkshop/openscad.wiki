@@ -48,6 +48,14 @@ While at it, improvements could include
 
 Difficulty: Relatively easy - especially if there is already Qt experience.
 
+# Improve DXF import
+
+We're importing DXF manually and don't support things like curves/splines.
+To remedy this, we should replace the DXF imported by e.g. DxfLib from RibbonSoft.
+The DXF import is limited to a single class in OpenSCAD and the changes can probably be made with minimal impact for the rest of the source code.
+
+Difficulty: Pretty easy.
+
 # OpenGL framework
 
 The current rendering infrastructure is scattered around with various bits partially belonging to external packages (CGAL, OpenCSG). Also, we're currently using immediate-mode OpenGL in some places. This is suspected to degrade rendering performance of large models. We should rewrite this code, preferably by implementing or using an existing rendering/scenegraph framework. A subgoal of this is to make sure that we're compatible with GLES2, which is important both in terms of WebGL, and because OpenGL drivers on ARM platforms tend to be GLES2-only.
