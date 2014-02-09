@@ -8,14 +8,6 @@ Sometimes, it's important to be able to prove near instantaneous previews, while
 
 Difficulty: Relatively hard. Might require a fair bit of refactoring. Rendering would be done off-screen. Threading might be an issue.
 
-# Improve DXF import
-
-We're importing DXF manually and don't support things like curves/splines.
-To remedy this, we should replace the DXF imported by e.g. DxfLib from RibbonSoft.
-This will require some internal refactoring requiring a lot of knowledge of the internals, but this will be handled by core developers.
-
-Difficulty: Pretty easy, similar to SVG
-
 # Improve STL import
 
 OpenSCAD fails on border-case STL models. This is typically caused by things like co-incident vertices caused by floating point inaccuracy. To improve this, this is the suggested path:
