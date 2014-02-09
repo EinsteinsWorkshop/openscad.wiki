@@ -89,7 +89,7 @@ Difficulty: Could be almost pure web dev, but requires some software architectur
 
 # Larger tasks for particularly experienced people
 
-These require deeper refactoring of the existing code base and/or longer discussions and subsequent consensus:
+These require deeper refactoring of the existing code base, longer discussions with subsequent consensus, as well as defining their scope in the first place:
 
 * List comprehensions: https://github.com/openscad/openscad/wiki#wiki-list-comprehensions
 * Multi-material support: https://github.com/openscad/openscad/wiki#wiki-multi-color-support-for-3d-printing
