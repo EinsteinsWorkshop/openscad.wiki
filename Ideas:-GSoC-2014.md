@@ -86,3 +86,13 @@ There are a number of projects out there which have partially implemented the la
 Suggestion: Use node.js to help glue together server and client parts and start off spawning OpenSCAD processes from node.js. We can then gradually work towards librarification of OpenSCAD, which the core developers can tackle this while the work is being done on the front-end.
 
 Difficulty: Could be almost pure web dev, but requires some software architecture experience
+
+# Larger tasks for particularly experienced people
+
+These require deeper refactoring of the existing code base and/or longer discussions and subsequent consensus:
+
+* List comprehensions: https://github.com/openscad/openscad/wiki#wiki-list-comprehensions
+* Multi-material support: https://github.com/openscad/openscad/wiki#wiki-multi-color-support-for-3d-printing
+* Rewrite OpenCSG with using modern OpenGL and OpenGL ES2 support, including WebGL
+* Experiment with improvements and/or alternatives to CGAL for performing time-consuming operations
+* Research possibilities for replacing our evaluation engine with an existing one (V8, scheme, Lua etc.)
