@@ -1,3 +1,5 @@
+Issue: https://github.com/openscad/openscad/issues/114
+
 # Goals
 
 * Make extrusion handling more general and flexible
