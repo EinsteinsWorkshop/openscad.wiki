@@ -1,4 +1,4 @@
-This is a list of ideas for student tasks for Google Summer of Code 2014.
+This is a list of ideas for student projects for Google Summer of Code 2014.
 
 # Issue Handling
 
