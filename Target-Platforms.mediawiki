@@ -1,6 +1,6 @@
 This is an attempt to enumerate target platforms and what libraries and tools are available. The idea is to structure OpenSCAD dependencies and minimum version requirements of misc libs and tools.
 
-* Mac OS X: We build all dependencies ourselves
+* Mac OS X: We build all dependencies ourselves. We support Mac OS X 10.8 or later as a development platform, using Xcode 5 (Apple clang  5; LLVM clang 3.3svn). gcc is no longer supported.
 * MacPorts: Most packages are very recent
 * Windows: We build all dependencies ourselves
 * Linux-static: FIXME
