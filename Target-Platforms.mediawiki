@@ -7,23 +7,27 @@ This is an attempt to enumerate target platforms and what libraries and tools ar
 
 Linux distributions:
 {|
-|Component || Ubuntu 12.10 || Ubuntu 12.04 LTS || Debian 6 (squeeze) || Debian wheezy || Fedora 17 || SUSE 12.x
+|Component || Ubuntu 12.10 || Ubuntu 12.04 LTS || Debian Wheezy || Debian Jessie || Fedora 17 || SUSE 12.x
 |-
-|Qt        || 
+| GCC    || [http://packages.ubuntu.com/quantal/gcc-4.7-source 4.7] || [http://packages.ubuntu.com/precise/gcc-4.7-base 4.7] || [https://packages.debian.org/wheezy/gcc-4.7 4.7] ||
 |-
-|CGAL      ||          ||
+| Clang  || [http://packages.ubuntu.com/quantal/clang 3.0] || [http://packages.ubuntu.com/precise/clang 3.0] || [https://packages.debian.org/wheezy/clang 3.0] ||
 |-
-|OpenCSG   ||          ||
+|Qt      || || || 
 |-
-|boost     ||          ||
+|CGAL    || [http://packages.ubuntu.com/quantal/libcgal-dev 4.0] || [http://packages.ubuntu.com/precise/libcgal-dev 3.9] || [https://packages.debian.org/wheezy/libcgal-dev 4.0] ||
 |-
-|eigen     ||          ||
+|OpenCSG || [http://packages.ubuntu.com/quantal/libopencsg-dev 1.3.2] || [http://packages.ubuntu.com/precise/libopencsg-dev 1.3.1] || [https://packages.debian.org/wheezy/libopencsg-dev 1.3.2] ||
 |-
-|gmp       ||          ||
+|boost   || [http://packages.ubuntu.com/quantal/libboost-all-dev 1.49] || [http://packages.ubuntu.com/precise/libboost-all-dev 1.48] || [https://packages.debian.org/wheezy/libboost-all-dev 1.49] ||
 |-
-|mpfr      ||          ||
+|eigen     || [http://packages.ubuntu.com/quantal/libeigen3-doc 3.1] || [http://packages.ubuntu.com/precise/libeigen3-dev 3.0.5] || [https://packages.debian.org/wheezy/libeigen3-dev 3.1.0]
 |-
-|glew      ||          ||
+|gmp       || [http://packages.ubuntu.com/quantal/libgmp-dev 5.0.2] || [http://packages.ubuntu.com/precise/libeigen3-dev 5.0.2] || [https://packages.debian.org/wheezy/libgmp-dev 5.0.5]
+|-
+|mpfr      || [http://packages.ubuntu.com/quantal/libmpfr-dev 3.1.0] || [http://packages.ubuntu.com/precise/libmpfr-dev 3.1.0] || [https://packages.debian.org/wheezy/libmpfr-dev 3.1.0]
+|-
+|glew      || [http://packages.ubuntu.com/quantal/libglew-dev 1.8.0] || [http://packages.ubuntu.com/precise/libglew1.6 1.6] || [https://packages.debian.org/wheezy/libglew-dev 1.7.0]
 |-
 |}
 
