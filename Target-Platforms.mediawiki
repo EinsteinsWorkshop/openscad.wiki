@@ -13,7 +13,7 @@ Linux distributions:
 |-
 | Clang  || [http://packages.ubuntu.com/quantal/clang 3.0] || [http://packages.ubuntu.com/precise/clang 3.0] || [https://packages.debian.org/wheezy/clang 3.0] || [https://packages.debian.org/jessie/clang 3.3] || [https://apps.fedoraproject.org/packages/clang 3.3] || [https://apps.fedoraproject.org/packages/clang 3.3] || [https://apps.fedoraproject.org/packages/clang 3.4] || suse
 |-
-|Qt      || quantal || precise || wheezy || [https://packages.debian.org/jessie/libqt5core5a 5.2.0] || [https://apps.fedoraproject.org/packages/qt 4.8.5] || [https://apps.fedoraproject.org/packages/qt 4.8.5] || [https://apps.fedoraproject.org/packages/qt 4.8.5] || suse
+|Qt      || quantal || precise || [https://packages.debian.org/wheezy/libqtcore4 4.8.2] || [https://packages.debian.org/jessie/libqt5core5a 5.2.0] || [https://apps.fedoraproject.org/packages/qt 4.8.5] || [https://apps.fedoraproject.org/packages/qt 4.8.5] || [https://apps.fedoraproject.org/packages/qt 4.8.5] || suse
 |-
 |CGAL    || [http://packages.ubuntu.com/quantal/libcgal-dev 4.0] || [http://packages.ubuntu.com/precise/libcgal-dev 3.9] || [https://packages.debian.org/wheezy/libcgal-dev 4.0] || [https://packages.debian.org/jessie/libcgal10 4.2] || [https://apps.fedoraproject.org/packages/CGAL 4.2] || [https://apps.fedoraproject.org/packages/CGAL 4.3] || [https://apps.fedoraproject.org/packages/CGAL 4.3] || suse
 |-
