@@ -7,7 +7,7 @@ This is an attempt to enumerate target platforms and what libraries and tools ar
 
 Linux distributions:
 {|
-|Component || Ubuntu 12.10 || Ubuntu 12.04 LTS || Debian Wheezy || Debian Jessie || Fedora 19 || Fedora 20 || Fedora rawhide || SUSE 12.x
+|Component || Ubuntu 12.10 || Ubuntu 12.04 LTS || Debian7 Wheezy || Debian8 Jessie || Fedora 19 || Fedora 20 || Fedora rawhide || SUSE 12.x
 |-
 | GCC    || [http://packages.ubuntu.com/quantal/gcc-4.7-source 4.7] || [http://packages.ubuntu.com/precise/gcc-4.7-base 4.7] || [https://packages.debian.org/wheezy/gcc-4.7 4.7] || [https://packages.debian.org/jessie/gcc 4.8.2] || [https://apps.fedoraproject.org/packages/gcc 4.8.2] || [https://apps.fedoraproject.org/packages/gcc 4.8.2] || [https://apps.fedoraproject.org/packages/gcc 4.8.2] || suse
 |-
