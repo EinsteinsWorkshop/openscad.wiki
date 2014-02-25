@@ -41,7 +41,7 @@ Difficulty: Easy-to-Medium. Qt-knowledge is a plus.
 
 The user interface could need a general brush-up (it's written in Qt).
 While at it, improvements could include
-* Improve code editor (look for external components): indentation, improve syntax and error highlighting, find&replace
+* Improve code editor (look for external components): indentation, improve syntax and error highlighting
 * Improve 3D interaction: better mouse interaction, render grids, better wireframe
 * Add more GUI items to Preferences
 * Rework menus (they're a bit messy)
