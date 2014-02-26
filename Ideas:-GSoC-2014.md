@@ -9,6 +9,7 @@ Suggesions:
 * Device a scheme to categorize issues making it easier to choose tasks.
 * Handle incoming issues and communicate with reporters to be able to categorize issues to the point where it's possible to fix it without further communication.
 * Select issues with suitable difficulties and fix them.
+* A document or other means to ensure essential information is logged with issue reports (version, OS info, checklist etc) - maybe a Help/Dump command to output relevant state info??
 
 Once issues reported by users are being fixed, we can push out snapshot binaries daily, to provide users with the opportunity to test and give feedback on fixes. This would be a very nice positive feedback loop for students.
 
