@@ -100,7 +100,7 @@ There are also a lack of consistent keyboard shortcuts for the menu commands (th
 
 Many issues have probably not been identified. 
 
-Difficulty: This task will require a large amount of research, testing, retesting, and re-re-testing, as well as extremely tedious UI programming, obscure cross-platform problems, and attention to detail. Ideally the student would have administrator access to at least two of the three supported platforms (Mac OSX, Linux, and Windows), and maybe even a braille device. 
+Difficulty: This task will require a large amount of research, testing, retesting, and re-re-testing, as well as extremely tedious UI programming, obscure cross-platform problems, and attention to detail. We are in the middle of switching from QT4 to QT5 so there may be problems there as well. Ideally the student would have administrator access to at least two of the three supported platforms (Mac OSX, Linux, and Windows), and maybe even a braille device. 
 
 # Larger tasks for particularly experienced people
 
