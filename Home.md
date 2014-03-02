@@ -61,6 +61,8 @@ Difficulty: Pretty straight-forward. The interface would be providing line segme
 
 ## [[GUI Feedback Loop Helpers]]
 
+## [[Remember Export Path]]
+
 # Infrastructure/Refactoring/Optimization opportunities
 
 ## No implicit union
