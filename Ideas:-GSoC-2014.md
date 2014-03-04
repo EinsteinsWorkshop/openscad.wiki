@@ -88,20 +88,6 @@ Suggestion: Use node.js to help glue together server and client parts and start 
 
 Difficulty: Could be almost pure web dev, but requires some software architecture experience
 
-# CAD for Blind and Sight Impaired People
-
-OpenSCAD, being text based, has the potential to be a CAD tool for blind people and sight impaired people, using screenreaders. However the 'polish' required to make this useful has not been done so it is currently extremely difficult, if not impossible, for blind users to make use of it. 
-
-This solution to this task would require downloading and testing several audio screen-reader programs, such as JAWS demo, and using this test environment, along with some research, to improve and rewrite parts of OpenSCAD that are unfriendly to blind users. For example, currently we have no way to switch keyboard focus to the Console pane from the keyboard itself, which means the Screen Reader cannot read compiler error messages. Also, under Linux, the Orca audio screen reader doesn't seem to work in the main Text Editor window.
-
-Also it would be nice to have more friendly output methods, for example, if compilation is successfull, perhaps an audible indication of this success would be helpful to the user, so they do not have to switch to the error console every time they hit 'compile'. The Render progress bar, as well, could perhaps be improved so that it could read out percentage numbers. 
-
-There are also a lack of consistent keyboard shortcuts for the menu commands (the GUI uses QT's "UI" framework..)
-
-Many issues have probably not been identified. 
-
-Difficulty: This task will require a large amount of research, testing, retesting, and re-re-testing, as well as extremely tedious UI programming, obscure cross-platform problems, and attention to detail. We are in the middle of switching from QT4 to QT5 so there may be problems there as well. Ideally the student would have administrator access to at least two of the three supported platforms (Mac OSX, Linux, and Windows), and maybe even a braille device. 
-
 # Larger tasks for particularly experienced people
 
 These require deeper refactoring of the existing code base, longer discussions with subsequent consensus, as well as defining their scope in the first place:
