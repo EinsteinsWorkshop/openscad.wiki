@@ -87,7 +87,7 @@ I have done a quick study of around 1000 packages collected from Thingiverse wit
      $ wc -l results
      954
 
-That is to say that only 27 scripts out of the 1000 tested have identifiers that occur in more than one namespace. This seems like an acceptable breakage.
+That is to say that only 27 scripts out of the 1000 tested have identifiers that occur in more than one namespace (in all cases the overlap was between the module and variable namespaces). This seems like an acceptable breakage.
 
 ## How to make the API general
 
