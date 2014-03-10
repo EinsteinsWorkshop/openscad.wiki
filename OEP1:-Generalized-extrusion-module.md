@@ -76,6 +76,19 @@ The examples show functions specified as strings. This assumes that functions ar
 
 Another option is to allow binding a function reference to a parameter value, or more generally, to a variable. This would also make it possible to pass functions as parameter to modules. To do this properly requires some thinking. The main issue right now appears to be that functions, modules and variables live in separate namespaces. This causes ambiguous lookup when a name could resolve both to a function and to a parameter holding a function reference. Perhaps we need to deprecate the possibility of functions, modules and variables having the same name.
 
+### Impact of merging namespaces
+
+I have done a quick study of around 1000 packages collected from Thingiverse with the [script](https://github.com/openscad/statistics-scripts/blob/master/download.sh) in `statistics-scripts`. `Check.hs` can be found [here](https://gist.github.com/bgamari/9459806),
+
+     $ ghc Check.hs
+     $ ./Check files/* > results
+     $ grep "^duplicates" results | wc -l
+     27
+     $ wc -l results
+     954
+
+That is to say that only 27 scripts out of the 1000 tested have identifiers that occur in more than one namespace. This seems like an acceptable breakage.
+
 ## How to make the API general
 
 Add a transformation() type node? That could even specify the range, or variable?
