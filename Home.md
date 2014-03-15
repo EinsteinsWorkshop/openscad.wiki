@@ -3,6 +3,7 @@ This is work in progress. Click the [Pages](_pages) tab to see all pages.
 
 # Overview
 
+* [[Google Summer of Code|Ideas:-GSoC-2014]]
 * [[Development HOWTO]]
 * [[Ideas for Development Tasks]]
 * Suggestion: [[OpenSCAD Enhancement Proposals]]
