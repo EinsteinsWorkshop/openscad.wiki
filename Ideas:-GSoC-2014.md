@@ -1,5 +1,7 @@
 This is a list of ideas for student projects for Google Summer of Code 2014.
 
+For information on requirements and how to apply, please visit the [BRL-CAD Ideas page](http://brlcad.org/wiki/Google_Summer_of_Code/Project_Ideas).
+
 # Issue Handling
 
 There are a lot of open issues with very varying difficulty and time needed to solve.
