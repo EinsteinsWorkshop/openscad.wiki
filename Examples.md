@@ -1,3 +1,5 @@
+Collecting ideas for restructuring the examples (https://github.com/openscad/openscad/issues/503)
+
 Filename        | Category | New Name          | Description
 ----------------|----------|-------------------|------------
 example004.scad | basics   | Difference-1.scad | simple difference example
