@@ -21,11 +21,12 @@ loft(<parameters>) {
 ### height   - height of the extrusion in case no path is used
 ### path - extrusion path
 
-Two options:
+Three options:
 
 1. f(t) = [X-Coordinate(t), Y-Coordinate(t), Z-Coordinate(t)]
   The given function will be called with a single argument ranging from 0.0-1.0. The function should return a 3D coordinate.
 2. list of coordinates
+3. A nine-dimensional extrusion path with 3 position coordinates, 3 orientation coordinates (default along the path), and 3 scaling coordinates (positive, default 1).
 
 This produces points in 3d space to be used as anchor points for the shape.
 
@@ -63,6 +64,8 @@ The function will be called with a single argument from 0.0-1.0 and return a val
 The function will be called with a single argument from 0.0-1.0 and return a 2D vector describing an offset  of the base 2D shape from its origin.
 
 # Discussion
+
+Polyhedron already allows for the creation of malformed surfaces.  For now 'correctness' of the generically extruded stuff can be left as a problem for the user as well.
 
 ## Ideas
 
