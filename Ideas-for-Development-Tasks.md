@@ -18,4 +18,13 @@ OpenSCAD fails on border-case STL models. This is typically caused by things lik
 
 Difficulty: Medium, but could be relatively isolated once the refactoring is in place
 
+# Interactive Editor
 
+An often requested feature on the Mailing-List is to allow more interaction in the text editor. One example is to change number literals while the cursor is positioned at the number.
+
+Keyboard:
+Command-Up/Down key +1 / -1
+Command-Shift-Up/Down key +0.1 / -0.1
+
+Mouse (quote from the post):
+"For example if I had a literal of 1.02 and the cursor was between the 0 and the 2, pushing the mouse wheel should increment the literal in 0.1 increments. The mouse wheel would normally scroll the text so perhaps this functionality should be via a keyboard modifier (alt?)."
