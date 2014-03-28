@@ -48,6 +48,7 @@ While at it, improvements could include
 * Improve 3D interaction: better mouse interaction, render grids, better wireframe
 * Add more GUI items to Preferences
 * Rework menus (they're a bit messy)
+* Add literal increment/decrement via keyboard shortcut and key-modified scrollwheel.
 
 Difficulty: Relatively easy - especially if there is already Qt experience.
 
