@@ -7,7 +7,8 @@ example004.scad | Basics   | difference_cube.scad   | a simple difference exampl
 example003.scad | Basics   | union.scad             | a simple union example 
 example002.scad | Basics   | intersection.scad      | a simple intersection example
 example005.scad | Basics   | translate.scad         | a simple translate example
-example006.scad | Basics   | iteration.scad         | an example ahowing the usage of for-loop
+example006.scad | Basics   | iteration.scad         | an example showing the usage of for-loop
+example025.scad | Basics   | offset.scad            | an example showing polygon offsetting
 example007.scad | Extrusion| cut_view.scad          | extrusion of a view
 example008.scad | Extrusion| text.scad              | extrusion of text 
 example009.scad | Extrusion| fan_view.scad          | extrusion of a fan view
