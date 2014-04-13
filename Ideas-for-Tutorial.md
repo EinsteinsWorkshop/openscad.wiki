@@ -18,7 +18,9 @@ Needs some ideas for simple objects to create
 
 ## Extrude 2D into 3D
 ### Linear extrude
-Example models: Cookie cutters
+Example models:
+* Tablecloth clip using 2d subsystem
+* Cookie cutters using DXF import for outline
 
 ### Rotate extrude
 Example models: ?
