@@ -16,6 +16,9 @@ Needs some ideas for simple objects to create
 ### Difference
 ### Intersection
 
+Example models:
+* Cable hanger
+
 ## Extrude 2D into 3D
 ### Linear extrude
 Example models:
@@ -26,6 +29,7 @@ Example models:
 Example models: ?
 
 # Advanced examples
+
 * construction of a gearbox
 
 # Tips & Tricks
