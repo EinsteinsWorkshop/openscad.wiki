@@ -5,7 +5,7 @@ This page is intended to collect ideas what to put into a longer Tutorial docume
 ## The building blocks
 ### 3D Shapes
 Show all possible shapes with examples for different parameters.
-sphere() / cube(size) / cylinder() / polyhedron()
+sphere() / cube() / cylinder() / polyhedron()
 ### 2D Shapes
 Show all possible shapes with examples for different parameters.
 circle() / square() / polygon()
@@ -18,7 +18,10 @@ Needs some ideas for simple objects to create
 
 ## Extrude 2D into 3D
 ### Linear extrude
+Example models: Cookie cutters
+
 ### Rotate extrude
+Example models: ?
 
 # Advanced examples
 * construction of a gearbox
