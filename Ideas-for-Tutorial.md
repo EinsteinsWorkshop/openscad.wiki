@@ -33,3 +33,11 @@ Example models: ?
 * construction of a gearbox
 
 # Tips & Tricks
+* Ranges include start & end so it does not match the usual for (a = 0;a < 10;a++) pattern
+
+count = 6;
+for (a = [0 : count]) {
+	rotate([0, 90, 360 / (count + 1) * a]) {
+		cylinder(r = 2, h = 40);
+	}
+}
