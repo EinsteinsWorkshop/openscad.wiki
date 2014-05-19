@@ -8,6 +8,19 @@ Sometimes, it's necessary to break backwards compatibility to be able to provide
 
 See [[OEP2:-Implicit-Unions]]
 
+## Namespaces
+
+See https://github.com/openscad/openscad/issues/522
+
+As a sub section: Consider unification of variable, function and module namespaces.
+
+## General module name and parameter cleanup
+
+The naming scheme and default values of the built-in OpenSCAD modules are not quite orthogonal and coherent. We should consider cleaning these up when doing a non-compatible language change.
+Examples:
+* ```linear_extrude``` takes a ```height``` parameter, while ```cylinder``` takes ```h```
+* ```sphere``` is centered around the origin while ```cube``` and ```cylinder``` is not.
+
 
 ## Assignment Semantics
 
