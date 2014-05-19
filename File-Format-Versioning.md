@@ -6,6 +6,8 @@ Sometimes, it's necessary to break backwards compatibility to be able to provide
 
 ## Assignment Semantics
 
+Started by Oskar on the mailing list:
+
 The sequential assignment semantics of the proposed let() should ideally be
 aligned with the future idea of having scoped variables, and I am interested
 in what the intention is here. The current behavior is (as has been
