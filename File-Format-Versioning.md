@@ -42,6 +42,7 @@ Examples:
 * ```linear_extrude``` takes a ```height``` parameter, while ```cylinder``` takes ```h```
 * ```sphere``` is centered around the origin while ```cube``` and ```cylinder``` is not.
 
+We should consider making argument lists a bit stricter with positional arguments too. For example, not allowing positional arguments located after named ones.
 
 ## Assignment Semantics
 
