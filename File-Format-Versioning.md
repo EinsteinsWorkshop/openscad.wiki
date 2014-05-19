@@ -2,6 +2,7 @@ Sometimes, it's necessary to break backwards compatibility to be able to provide
 
 # Versioning
 
+## Tagging
 One way of versioning OpenSCAD files is to add a version tag, similar to e.g. [GLSL](http://en.wikipedia.org/wiki/OpenGL_Shading_Language#Versions) or [VRML](http://en.wikipedia.org/wiki/VRML)
 
 ```
@@ -12,6 +13,16 @@ union() {
   sphere();
 }
 ```
+
+This enables us to detect for which version of OpenSCAD a design was intended.
+
+When creating new files with the built-in editor, we could automatically add a missing tag.
+When opening a file without a tag, we could issue a warning
+
+Existing OpenSCAD designs shouldn't suffer from changes in the language. To handle old designs, we could
+* Issue a warning and have people use an old version of OpenSCAD
+* Offer to upgrade existing designs
+* Have two built-in renderers and give users an option to use the old one
 
 # Language changes
 
