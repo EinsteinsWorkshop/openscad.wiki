@@ -49,16 +49,17 @@ newlist = function(list); // returns [0.17364817766693033, 0.3420201433256687, 0
 ## Geometry features
 ### Line and point geometries
 ### Text primitives (https://github.com/openscad/openscad/pull/633)
-### Polygon/polyhedron offset (https://github.com/openscad/openscad/issues/483)
 
 # New functionality
 
-## SVG import/export
-Today we support DXF import/export for 2D data. SVG is a much more widely used format for this. While exporting is trivial, importing needs to be robust and well tested.
+## SVG import
+Today we support DXF importfor 2D data. SVG is a much more widely used format for this.Importing needs to be robust and well tested.
 
 Difficulty: Pretty straight-forward. The interface would be providing line segments to an internal 2D polygon class
-## AMF export
+
 ## OBJ import/export
+
+For import, see https://github.com/openscad/openscad/issues/351
 
 # New GUI Features
 
