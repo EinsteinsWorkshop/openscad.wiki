@@ -47,6 +47,7 @@ support.
 
 The following case is interesting too:
 
+```
    i = 1;
    module foo() {
        function f() = i;
@@ -59,6 +60,7 @@ The following case is interesting too:
        echo(b);
    }
    foo();
+```
 
 Before testing, can you guess what it outputs? Should module calls be
 interleaved with expression evaluation?
