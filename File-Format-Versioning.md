@@ -4,6 +4,11 @@ Sometimes, it's necessary to break backwards compatibility to be able to provide
 
 # Language changes
 
+## Implicit Unions
+
+See [[OEP2:-Implicit-Unions]]
+
+
 ## Assignment Semantics
 
 Started by Oskar on the mailing list:
