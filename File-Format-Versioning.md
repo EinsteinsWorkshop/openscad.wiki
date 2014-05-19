@@ -54,8 +54,8 @@ discussed before) not ideal, and there may be a few different options of how
 to change that. Considering the following two cases (and their current
 behavior in the comment)
 
-   a=1; b=a; a=2;  // b == 2
-   d=c; c=2; // WARNING: Ignoring unknown variable 'c', d == undef
+    a=1; b=a; a=2;  // b == 2
+    d=c; c=2; // WARNING: Ignoring unknown variable 'c', d == undef
 
 The options I see are:
 
