@@ -2,6 +2,17 @@ Sometimes, it's necessary to break backwards compatibility to be able to provide
 
 # Versioning
 
+One way of versioning OpenSCAD files is to add a version tag, similar to e.g. [GLSL](http://en.wikipedia.org/wiki/OpenGL_Shading_Language#Versions) or [VRML](http://en.wikipedia.org/wiki/VRML)
+
+```
+#openscad 2014.03
+
+union() {
+  cube(); 
+  sphere();
+}
+```
+
 # Language changes
 
 ## Implicit Unions
