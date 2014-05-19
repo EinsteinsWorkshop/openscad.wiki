@@ -20,6 +20,8 @@ TODO: We should also create a development support wiki, discussing how to get st
 
 ### List Comprehensions
 
+See https://github.com/openscad/openscad/pull/792
+
 OpenSCAD functions are very limited. They basically evaluate one single expression, which does not include e.g. using for loops. Generating lists of content is this pretty hard.
 
 One idea on how to improve this is to implement list comprehension. These are well-known constructs in languages like e.g. Python. Typical list comprehension functions would be e.g. map, reduce, filter.
