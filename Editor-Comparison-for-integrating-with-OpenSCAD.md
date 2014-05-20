@@ -3,11 +3,14 @@
 * syntax highlighting
 * code autocompletion
 * brace completion
+* error indicators
+* Line numbers
 
 ## QEmacs - 
 * multibuffer
 * syntax highlighing
 * code autocompletion
+* error indicator
 * need to memorize commands
 * less mature
 * standalone widget, ie less feasibility to integrate
@@ -20,3 +23,4 @@
 ## OpenSCAD editor
 * simple
 * syntax highlighting
+* error indicator
