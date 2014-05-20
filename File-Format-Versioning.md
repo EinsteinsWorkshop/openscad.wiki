@@ -23,6 +23,8 @@ Existing OpenSCAD designs shouldn't suffer from changes in the language. To hand
 * Offer to upgrade existing designs
 * Have two built-in renderers and give users an option to use the old one
 
+Alternatively, could have a 'base' version on preferences which is added to a new file, and used implicitly as the base for opened files missing a version spec (rather than adding text to an opened file - don't want to do changes to existing files). That way a user can work with a fixed version (of the language) while using updates (for bug fixes etc) without having to transition to the next language version/features etc, until they are ready.
+
 # Language changes
 
 ## Implicit Unions
