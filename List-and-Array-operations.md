@@ -1,10 +1,27 @@
 This is an attempt to collect ideas and discussion on list/array operations.
+NB! Below, we'll try to use "lists" as a concept covering what's sometimes called "arrays" or "vectors".
 
-Issues:
-* [#201 - Feature request: Vector append](https://github.com/openscad/openscad/issues/201)
+# Current Functionality
 
-Resources:
-* Vector append in RapCAD: http://www.gilesbathgate.com/2011/09/rapcad-dynamic-arrays/
+list1 = [1,2,-1,5,4];
+list2 = [11,12];
+
+max(list1); // Returns 5
+min(list1); // Returns -1
+concat(list1,list2); // Returns [1,2,-1,5,4,11,12]
+2*list2; // Returns [22,24];
+[for (i=list) 2*i]; // Returns [2,4,-2,10,8]
+[for (i=list) if(i>0) 2*i]; // Returns [2,4,10,8]
+
+# Future Ideas
+
+# Old Discussion
+
+* concat()
+   * https://github.com/openscad/openscad/issues/201
+   * Vector append in RapCAD: http://www.gilesbathgate.com/2011/09/rapcad-dynamic-arrays/
+   * Using comma as concatenation operator: ``` newlist = lista, listb; ``` 
+   * Use the concatenation operator from the [D programming language](http://dlang.org/arrays.html#array-concatenation): ``` lista ~= listb;  listc = lista ~ listb; ```
 
 Ideas:
 * Functional list paradigm: cons/car/cdr
@@ -14,16 +31,6 @@ Ideas:
    * ``` list = [5,4,3,2,1,0];
 list2 = list[2,4]; // returns [3,1] ```
 
-* Concatenation
-   * Using comma as concatenation operator: ``` newlist = lista, listb; ``` 
-   * Use the concatenation operator from the [D programming language](http://dlang.org/arrays.html#array-concatenation): ``` lista ~= listb;  listc = lista ~ listb; ```
-```
-list = [];
-r=10;
-for (i=[0:10:360]) {
-  list ~= [[cos(i)*r, sin(i)*r, 0]];
-}
-```
    * Use stack-like push / unshift
 
 * Declare lists in the same way as ranges
