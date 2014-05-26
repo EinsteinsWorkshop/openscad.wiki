@@ -1,4 +1,24 @@
+# Status and References
+
+### Status as of 2014-05-26
+
+* Different example/prototype code exists
+* Nothing ready for merging to master yet
+* Open discussion about how to fit the functionality into the language
+* May be separated into two parts (```sweep()``` to move a 2D shape along a path in 2D and/or 3D, ```loft()``` that includes morphing from/to different 2D shapes)
+* May need additional core features like list comprehensions
+
+### Github
+
 Issue: https://github.com/openscad/openscad/issues/114
+
+### Mailinglist
+
+* [Feature request: extrude along path (Jan 06, 2010)](forum.openscad.org/Feature-request-extrude-along-path-td81.html)
+* [Extrusion along an arbitrary path (Jun 04, 2011)](http://forum.openscad.org/Extrusion-along-an-arbitrary-path-td1140.html)
+* [OEP1: Generalized extrusion module (Nov 24, 2013)](forum.openscad.org/OEP1-Generalized-extrusion-module-td6068.html)
+* [slow render (Jan 20, 2014)](http://forum.openscad.org/slow-render-td6556.html)
+* [Experiment with rounded extrusions (May 16, 2014)](http://forum.openscad.org/Experiment-with-rounded-extrusions-td7928.html)
 
 # Goals
 
