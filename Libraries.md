@@ -1,5 +1,10 @@
 * OpenSCAD libraries on Thingiverse: http://www.thingiverse.com/openscad/collections/libraries
 
+* BOLTS library
+  * by Johannes Reinhardt
+  * [LGPLv2.1]
+  * http://jreinhardt.github.io/BOLTS/
+
 * OpenSCAD library for nuts and bolts
   * by Johannes Kneer (https://github.com/JohK)
   * [GPL]
