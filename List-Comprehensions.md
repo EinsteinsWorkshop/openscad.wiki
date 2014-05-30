@@ -2,6 +2,7 @@ See https://github.com/openscad/openscad/pull/792 and https://github.com/opensca
 
 OpenSCAD now support list comprehensions.
 List comprehensions implement map and filter functionality over ranges and lists.
+In addition, concat() can be used to concatenate lists.
 
 Syntax:
 
@@ -17,3 +18,7 @@ concat(list1,list2); // Returns [1,2,-1,5,4,11,12]
 [for (i=list) 2*i]; // Returns [2,4,-2,10,8]
 [for (i=list) if(i>0) 2*i]; // Returns [2,4,10,8]
 ```
+
+# Examples
+
+
