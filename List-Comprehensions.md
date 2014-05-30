@@ -1,16 +1,19 @@
+See https://github.com/openscad/openscad/pull/792 and https://github.com/openscad/openscad/issues/814
 
-See https://github.com/openscad/openscad/pull/792
+OpenSCAD now support list comprehensions.
+List comprehensions implement map and filter functionality over ranges and lists.
 
-OpenSCAD functions are very limited. They basically evaluate one single expression, which does not include e.g. using for loops. Generating lists of content is this pretty hard.
+Syntax:
 
-One idea on how to improve this is to implement list comprehension. These are well-known constructs in languages like e.g. Python. Typical list comprehension functions would be e.g. map, reduce, filter.
 
-Syntax needs to be discussed.
-One random suggestion:
 ```
-list=[10,20,30,40,50];
-function(list) = for (item=list) yield sin(item);
+list1 = [1,2,-1,5,4];
+list2 = [11,12];
 
-newlist = function(list); // returns [0.17364817766693033, 0.3420201433256687, 0.49999999999999994, 0.6427876096865393, 0.766044443118978]
+max(list1); // Returns 5
+min(list1); // Returns -1
+concat(list1,list2); // Returns [1,2,-1,5,4,11,12]
+2*list2; // Returns [22,24];
+[for (i=list) 2*i]; // Returns [2,4,-2,10,8]
+[for (i=list) if(i>0) 2*i]; // Returns [2,4,10,8]
 ```
-..or more terse, e.g.: ```function(list) = [sin(item) for item in list];```
