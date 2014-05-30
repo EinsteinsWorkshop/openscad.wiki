@@ -1,19 +1,8 @@
 This is an attempt to collect ideas and discussion on list/array operations.
 NB! Below, we'll try to use "lists" as a concept covering what's sometimes called "arrays" or "vectors".
 
-# Current Functionality
+**For current list comprehension functionality, see [[List Comprehensions]]**
 
-```
-list1 = [1,2,-1,5,4];
-list2 = [11,12];
-
-max(list1); // Returns 5
-min(list1); // Returns -1
-concat(list1,list2); // Returns [1,2,-1,5,4,11,12]
-2*list2; // Returns [22,24];
-[for (i=list) 2*i]; // Returns [2,4,-2,10,8]
-[for (i=list) if(i>0) 2*i]; // Returns [2,4,10,8]
-```
 # Future Ideas
 
 # Old Discussion
