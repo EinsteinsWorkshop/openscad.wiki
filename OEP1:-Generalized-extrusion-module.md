@@ -14,9 +14,9 @@ Issue: https://github.com/openscad/openscad/issues/114
 
 ### Mailinglist
 
-* [Feature request: extrude along path (Jan 06, 2010)](forum.openscad.org/Feature-request-extrude-along-path-td81.html)
+* [Feature request: extrude along path (Jan 06, 2010)](http://forum.openscad.org/Feature-request-extrude-along-path-td81.html)
 * [Extrusion along an arbitrary path (Jun 04, 2011)](http://forum.openscad.org/Extrusion-along-an-arbitrary-path-td1140.html)
-* [OEP1: Generalized extrusion module (Nov 24, 2013)](forum.openscad.org/OEP1-Generalized-extrusion-module-td6068.html)
+* [OEP1: Generalized extrusion module (Nov 24, 2013)](http://forum.openscad.org/OEP1-Generalized-extrusion-module-td6068.html)
 * [slow render (Jan 20, 2014)](http://forum.openscad.org/slow-render-td6556.html)
 * [Experiment with rounded extrusions (May 16, 2014)](http://forum.openscad.org/Experiment-with-rounded-extrusions-td7928.html)
 
