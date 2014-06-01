@@ -94,6 +94,15 @@ http://piratepad.net/LLU3j8QIJh
 
 Look at e.g. Mathematica's ParametricPlot3D function for inspiration.
 
+## How to describe the 2D shapes
+
+2D shapes can be described in two ways:
+* Use OpenSCAD's 2D subsystem to create a 2D shape using a tree of CSG operators
+* Describe 2D shapes using lists (e.g. through list comprehensions, concat and other functions)
+
+The first way is likely to be more logic to average users, while the second might be used my more mathematically minded people. We'd likely have to support both ways. As lists of vertices can be fed directly to the ```polygon()``` module, supporting the first explicitly should be sufficient.
+
+
 ## How to bind the function
 
 The examples show functions specified as strings. This assumes that functions are looked up in the scope where loft() is instantiated. This way of binding functions cause some challenges wrt. caching of nodes, as we can no longer look at the expanded representation of a module instantiation and deduct how to render it.
