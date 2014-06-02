@@ -3,9 +3,8 @@
 ### Status as of 2014-05-26
 
 * Different example/prototype code exists
-* Nothing ready for merging to master yet
 * Open discussion about how to fit the functionality into the language
-* May be separated into two parts (```sweep()``` to move a 2D shape along a path in 2D and/or 3D, ```loft()``` that includes morphing from/to different 2D shapes)
+* Discussions indicate that this should be split into ```sweep()``` and ```loft()```, where the primary difference is that loft() offers morphing between different 2D shapes
 * Some user-space experiments: https://gist.github.com/kintel/4645e2c91eb02e577688
 
 ### Github
