@@ -38,14 +38,13 @@ Different types of paths have been suggested:
 
 ### Curve paths
 
-In this case, a _path_ is a list of 2D or 3D coordinates describing a curve in space.
+In this case, a _path_ is a list of 2D or 3D coordinates describing a curve in space. The user is thus responsible for discretizing the curve.
 
-Open questions:
-* How do we define reference frames along the path?
+This is likely to be the easier way for users to describe paths. The downside is that we need to calculate reference frames along the path. As there are many ways of doing this, we should offer a reasonable default, and perhaps additional parameters for typical use-cases (e.g. frenet, rotation-minimizing and perhaps stuff like locking an axis to a direction or a point in space).
 
 ### Transformation path
 
-In this case, a _path_ is a list of 3x2 or 4x4 transformation matrices describing a curve in space including its reference frame
+In this case, a _path_ is a list of 3x2 or 4x4 transformation matrices describing a curve in space including its reference frame. This is a generalization of the above and would pass the responsibility to define reference frames to the user. To make this more manageable, we could supply a user-space library for building such frames.
 
 ### Function
 
@@ -55,7 +54,7 @@ Open questions:
 * How do we decide on discretization of the function?
 * This requires us to extend the OpenSCAD language with function references. We could postpone this variant to a later point in time.
 
-## Ideas
+## Old Ideas
 
 http://piratepad.net/LLU3j8QIJh
 
