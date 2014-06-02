@@ -14,9 +14,9 @@ list2 = [11,12];
 max(list1); // Returns 5
 min(list1); // Returns -1
 concat(list1,list2); // Returns [1,2,-1,5,4,11,12]
-2*list2; // Returns [22,24];
-[for (i=list) 2*i]; // Returns [2,4,-2,10,8]
-[for (i=list) if(i>0) 2*i]; // Returns [2,4,10,8]
+list3 = 2*list2; // Returns [22,24];
+[for (i=list1) 2*i]; // Returns [2,4,-2,10,8]
+[for (i=list1) if(i>0) 2*i]; // Returns [2,4,10,8]
 ```
 
 # Examples
