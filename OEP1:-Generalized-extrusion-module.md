@@ -53,7 +53,7 @@ In this case, the curve is defined by a passed function reference. The function 
 
 Open questions:
 * How do we define how many parametrization steps to perform?
-
+* This requires us to extend the OpenSCAD language with function references. We could postpone this variant to a later point in time.
 
 ## Ideas
 
