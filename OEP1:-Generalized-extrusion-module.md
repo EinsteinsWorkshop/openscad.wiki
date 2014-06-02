@@ -6,7 +6,6 @@
 * Nothing ready for merging to master yet
 * Open discussion about how to fit the functionality into the language
 * May be separated into two parts (```sweep()``` to move a 2D shape along a path in 2D and/or 3D, ```loft()``` that includes morphing from/to different 2D shapes)
-* May need additional core features like list comprehensions
 * Some user-space experiments: https://gist.github.com/kintel/4645e2c91eb02e577688
 
 ### Github
