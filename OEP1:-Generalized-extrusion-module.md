@@ -27,65 +27,33 @@ Issue: https://github.com/openscad/openscad/issues/114
 * Allow extrusion along a path
 * Make use of functions to describe the behavior
 
-# API (see discussion below)
+# API
 
-This lists the API shown in the examples. That needs to be amended to be more flexible regarding the specification of transformations. The working name for the module is ```loft()```, but it could just as well be ```extrude()``` or any other suitable names.
+This attempts to formalize an API based on discussions so far.
 
-```
-loft(<parameters>) {
-    <2d child nodes>
-}
-```
-## Parameters
+## ```sweep(<path>) <2d shape>```
 
-### height   - height of the extrusion in case no path is used
-### path - extrusion path
+This version sweeps the given 2D shape across the path.
+Different types of paths have been suggested:
 
-Three options:
+### Curve paths
 
-1. f(t) = [X-Coordinate(t), Y-Coordinate(t), Z-Coordinate(t)]
-  The given function will be called with a single argument ranging from 0.0-1.0. The function should return a 3D coordinate.
-2. list of coordinates
-3. A nine-dimensional extrusion path with 3 position coordinates, 3 orientation coordinates (default along the path), and 3 scaling coordinates (positive, default 1).
+In this case, a _path_ is a list of 2D or 3D coordinates describing a curve in space.
 
-This produces points in 3d space to be used as anchor points for the shape.
+Open questions:
+* How do we define reference frames along the path?
 
-### slices - number of steps to call the functions
+### Transformation path
 
-If a list of coordinates was given for path, this might be redundant.
+In this case, a _path_ is a list of 3x2 or 4x4 transformation matrices describing a curve in space including its reference frame
 
-### rotate - 2D rotation
+### Function
 
-Three alternatives:
+In this case, the curve is defined by a passed function reference. The function is parametrizing the path using a parameter from 0-1. The return value of the function is either a 2D/3D vector or a 3x3/4x4 transformation matrix (see above)
 
-1. f(t) = Rotation(t)
-2. f(t) = [X-Rotation(t), Y-Rotation(t), Z-Rotation(t)]
-3. List of rotations
+Open questions:
+* How do we define how many parametrization steps to perform?
 
-Same as twist in today's linear_extrude(), but can be given as a function similar to the path parameter.
-The function will be called with a single argument from 0.0-1.0 and return a value in degrees rotation of the base 2D shape around the origin. The alternative form would specify a 3D transform as replacement for the default behavior which is to orient the shape to point in the direction of the next point in the path.
-
-### scale - 2D scale 
-
-Two variants:
-
-1. f(t) = Scale(t)
-2. f(t) = [X-Scale(t), Y-Scale(t)]
-3. List of scale factors
-
-Same as scale in today's linear_extrude(), but can be given as a function similar to the path parameter.
-The function will be called with a single argument from 0.0-1.0 and return a value describing a scale factor of the base 2D shape. If the function returns a 2D vector, the X- and Y- axes will be scaled separately.
-
-### offset - 2D translation
-
-* f(t) = [X-Offset(t), Y-Offset(t)]
-3. List of offsets
-
-The function will be called with a single argument from 0.0-1.0 and return a 2D vector describing an offset  of the base 2D shape from its origin.
-
-# Discussion
-
-Polyhedron already allows for the creation of malformed surfaces.  For now 'correctness' of the generically extruded stuff can be left as a problem for the user as well.
 
 ## Ideas
 
