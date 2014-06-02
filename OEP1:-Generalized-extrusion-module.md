@@ -53,6 +53,16 @@ Open questions:
 * How do we decide on discretization of the function?
 * This requires us to extend the OpenSCAD language with function references. We could postpone this variant to a later point in time.
 
+## ```loft() <oriented 2d shapes>```
+
+_loft_ is also called _skin_ in the discussions.
+
+The idea of _loft_ is that it successively morphs one shape into the next.
+To be able to discretize shape or movement formulas, it's possible to use _for loops_ with loft, e.g.:
+```
+loft() for(i=[0:10]) translate([0,0,i]) square(10*i);
+```
+
 ## Old Ideas
 
 http://piratepad.net/LLU3j8QIJh
