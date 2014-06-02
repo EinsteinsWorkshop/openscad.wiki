@@ -1,3 +1,10 @@
+# Goals
+
+* Make extrusions more general and flexible
+* Handle transformations along the extrusion
+* Allow extrusion along a path
+* Make use of functions to describe the paths
+
 # Status and References
 
 ### Status as of 2014-05-26
@@ -18,13 +25,6 @@ Issue: https://github.com/openscad/openscad/issues/114
 * [OEP1: Generalized extrusion module (Nov 24, 2013)](http://forum.openscad.org/OEP1-Generalized-extrusion-module-td6068.html)
 * [slow render (Jan 20, 2014)](http://forum.openscad.org/slow-render-td6556.html)
 * [Experiment with rounded extrusions (May 16, 2014)](http://forum.openscad.org/Experiment-with-rounded-extrusions-td7928.html)
-
-# Goals
-
-* Make extrusion handling more general and flexible
-* Handle transformations along the extrusion
-* Allow extrusion along a path
-* Make use of functions to describe the behavior
 
 # API
 
