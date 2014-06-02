@@ -52,7 +52,7 @@ In this case, a _path_ is a list of 3x2 or 4x4 transformation matrices describin
 In this case, the curve is defined by a passed function reference. The function is parametrizing the path using a parameter from 0-1. The return value of the function is either a 2D/3D vector or a 3x3/4x4 transformation matrix (see above)
 
 Open questions:
-* How do we define how many parametrization steps to perform?
+* How do we decide on discretization of the function?
 * This requires us to extend the OpenSCAD language with function references. We could postpone this variant to a later point in time.
 
 ## Ideas
