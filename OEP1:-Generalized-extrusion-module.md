@@ -54,9 +54,11 @@ In this case, a _path_ is a list of 3x4 or 4x4 transformation matrices describin
 
 In this case, the curve is defined by a passed function reference. The function is parametrizing the path using a parameter from 0-1. The return value of the function is either a 2D/3D vector or a 3x3/4x4 transformation matrix (see above).
 
-Open questions:
+### Open questions:
+
 * How do we decide on discretization of the function? -- We could make use of $fa, $fs, and/or offer an explicit slices parameter. The slices could be located either uniformly along the path or dependent on local curvature.
 * This requires us to extend the OpenSCAD language with function values. We could postpone this variant to a later point in time.
+* How do we handle self-intersecting extrusions? Ideally, we should guarantee a manifold result, but we might need to postpone this guarantee and let the user be responsible for this (by e.g. splitting up a sweep into multiple non-intersecting sub-sweeps and let CGAL do the union job).
 
 ## ```loft() <oriented 2d shapes>```
 
