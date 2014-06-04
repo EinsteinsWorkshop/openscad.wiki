@@ -98,3 +98,16 @@ Here's the same function written using the 'named let' feature:
 
 A 'named let' is just like a regular let, except that it binds an additional identifier (in this case, 'f') to a function. If you don't call the function, it behaves like a normal let expression. If you do call the function, then you iterate with a new set of values that are bound to the original local variables.
 
+
+#### Disallow Duplicate Definitions
+
+OpenSCAD silently allows duplicate definitions, but the semantics are pretty unintuitive, e.g. the following causes 4 to be printed twice:
+```
+  x=2;
+  echo(x);
+  x=4;
+  echo(x);
+```
+
+The reason for this is that, on the cmd-line, we allow any variable to be reassigned. This is done by appending whatever expressions sent on the cmd-line to the OpenSCAD document in questions. To override global variables, the expressions need to be available for the entire document. If we change how we handle duplicate definitions, this common use-case needs to be supported.
+
