@@ -3,6 +3,7 @@ This is a suggestion to extend function and variable definitions to allow storin
 ### Discussions
 
 * http://forum.openscad.org/Variable-assignment-expression-tt7670.html
+* http://forum.openscad.org/Assignment-semantics-tt7913.html
 * https://github.com/openscad/openscad/issues/347
 
 ## Suggestions
@@ -110,4 +111,3 @@ OpenSCAD silently allows duplicate definitions, but the semantics are pretty uni
 ```
 
 The reason for this is that, on the cmd-line, we allow any variable to be reassigned. This is done by appending whatever expressions sent on the cmd-line to the OpenSCAD document in questions. To override global variables, the expressions need to be available for the entire document. If we change how we handle duplicate definitions, this common use-case needs to be supported.
-
