@@ -57,6 +57,8 @@ function myfunc(t) = let(turns=10, pitch=1) [r*cos(t*turns*360), r*sin(t*turns*3
 sweep(path=myfunc) circle();
 ```
 
+Since functions and constants (and modules) currently all have their own namespace, we need to be careful about backwards compatibility. Two primary ways of dealing with this is to either merge namespaces or to have a smart ways of disambiguating expressions bound to the same name at lookup time.
+
 ### Anonymous functions (aka. lambda expression)
 
 ```function(<args>) <expression>```
