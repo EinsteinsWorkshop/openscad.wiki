@@ -41,6 +41,16 @@ n = 42;
 ```
 
 For this to work, value lookup inside function bodies needs to be recursive in nature.
+Late binding (variables are bound at call time), is an alternative in this case to to recursive lookup. The two methods could give different results in the following case:
+```
+n = 42;
+{
+    function f() = n;
+    echo(f());
+    n = 5;
+    echo(f());
+}
+```
 
 ### Function References
 
@@ -55,6 +65,14 @@ myfunc(45); // equivalent to sin(45)
 ```
 function myfunc(t) = let(turns=10, pitch=1) [r*cos(t*turns*360), r*sin(t*turns*3600), t*pitch*turns];
 sweep(path=myfunc) circle();
+```
+
+For declaring function arguments inline the function call, one or more of the following syntaxes could work:
+
+```
+sweep(path(t) = rotation(t*45)) square();
+sweep(path = function(t) rotation(t*45)) square();
+sweep(function path(t) = rotation(t*45)) square();
 ```
 
 Since functions and constants (and modules) currently all have their own namespace, we need to be careful about backwards compatibility. Two primary ways of dealing with this is to either merge namespaces or to have a smart ways of disambiguating expressions bound to the same name at lookup time.
@@ -99,8 +117,16 @@ Here's the same function written using the 'named let' feature:
       n <= 1 ? result : f(n-1, n*result)
 ```
 
-A 'named let' is just like a regular let, except that it binds an additional identifier (in this case, 'f') to a function. If you don't call the function, it behaves like a normal let expression. If you do call the function, then you iterate with a new set of values that are bound to the original local variables.
+A 'named let' is just like a regular let, except that it binds an additional identifier (in this case, 'f') to a function. If you don't call the function, it behaves like a normal let expression. If you do call the function, then you iterate with a new set of values that are bound to the original local variables. The named let above is equivalent to the following syntax:
 
+```
+  function fact(n) =
+    let (function f(n=n, result=1) = n <= 1 ? result : f(n-1, n*result))
+        f();
+```
+
+
+There is one problem with the named let syntax: Anonymous let() offers sequential assignment while function calls use parallel assignment semantics. In order to make sense, named let() should use parallel  rather than sequential assignment.
 
 #### Disallow Duplicate Definitions
 
