@@ -35,23 +35,28 @@ This attempts to formalize an API based on discussions so far.
 This version sweeps the given 2D shape across the path.
 Different types of paths have been suggested:
 
-### Curve paths
+### Discretized space curves
 
 In this case, a _path_ is a list of 2D or 3D coordinates describing a curve in space. The user is thus responsible for discretizing the curve.
 
-This is likely to be the easier way for users to describe paths. The downside is that we need to calculate reference frames along the path. As there are many ways of doing this, we should offer a reasonable default, and perhaps additional parameters for typical use-cases (e.g. frenet, rotation-minimizing and perhaps stuff like locking an axis to a direction or a point in space).
+This is likely to be the easier way for users to describe paths. The downside is that we need to calculate reference frames along the path. As there are many ways of doing this, we should offer a reasonable default, and perhaps additional parameters for typical use-cases such as:
+ * Modified Frenet
+ * Torsion minimizing
+ * Lock one axis (to a direction or a point in space)
+ * Inertial/glide
+One other aspect is the possibility to interpolate the path using splines or subdivision functions.
 
-### Transformation path
+### Discretized transformation path
 
-In this case, a _path_ is a list of 3x2 or 4x4 transformation matrices describing a curve in space including its reference frame. This is a generalization of the above and would pass the responsibility to define reference frames to the user. To make this more manageable, we could supply a user-space library for building such frames.
+In this case, a _path_ is a list of 3x4 or 4x4 transformation matrices describing a curve in space including its reference frame. This is a generalization of the above and would pass the responsibility to define reference frames to the user. To make this more manageable, we should supply a user-space library for building such frames.
 
 ### Function
 
-In this case, the curve is defined by a passed function reference. The function is parametrizing the path using a parameter from 0-1. The return value of the function is either a 2D/3D vector or a 3x3/4x4 transformation matrix (see above)
+In this case, the curve is defined by a passed function reference. The function is parametrizing the path using a parameter from 0-1. The return value of the function is either a 2D/3D vector or a 3x3/4x4 transformation matrix (see above).
 
 Open questions:
-* How do we decide on discretization of the function?
-* This requires us to extend the OpenSCAD language with function references. We could postpone this variant to a later point in time.
+* How do we decide on discretization of the function? -- We could make use of $fa, $fs, and/or offer an explicit slices parameter. The slices could be located either uniformly along the path or dependent on local curvature.
+* This requires us to extend the OpenSCAD language with function values. We could postpone this variant to a later point in time.
 
 ## ```loft() <oriented 2d shapes>```
 
@@ -62,6 +67,11 @@ To be able to discretize shape or movement formulas, it's possible to use _for l
 ```
 loft() for(i=[0:10]) translate([0,0,i]) square(10*i);
 ```
+
+Points for discussion:
+ * For certain applications, the profiles being lofted must be nonplanar. _polygon()_ with 3D points could possibly be used for this.
+ * How to associate boundary points between two profiles. Some kind of tension minimization may be best. Steiner points could be added to reduce triangulation artifacts.
+ * We could potentially offer different kinds of transitions between profiles. While a linear loft between two profiles would leave the quantization entirely to the user, intermediary slices could be generated using constraints or parameters for each loft node. Such constraints could for example define a smooth or hard transition (continuous or discontinuous surface gradients), rounding/fillets, etc.
 
 ## Old Ideas
 
