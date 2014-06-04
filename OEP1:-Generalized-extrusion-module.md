@@ -50,6 +50,8 @@ One other aspect is the possibility to interpolate the path using splines or sub
 
 In this case, a _path_ is a list of 3x4 or 4x4 transformation matrices describing a curve in space including its reference frame. This is a generalization of the above and would pass the responsibility to define reference frames to the user. To make this more manageable, we should supply a user-space library for building such frames.
 
+As with space curves, interpolating between transformations could be useful. If we want to e.g. replace today's linear_extrude with a user-space implementation using sweep, this would be necessary (but could perhaps be done in user-space as well).
+
 ### Function
 
 In this case, the curve is defined by a passed function reference. The function is parametrizing the path using a parameter from 0-1. The return value of the function is either a 2D/3D vector or a 3x3/4x4 transformation matrix (see above).
