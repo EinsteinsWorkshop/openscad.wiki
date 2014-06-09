@@ -1,8 +1,13 @@
-1. Syntax highlighting or C++ lexer.
-2. Auto code completion.
-3. Line Number at left margin (already implemented).
-4. Editor background color.
-5. Current line background color.
-6. Matching brace selection.
-7. Text indentation.
-8. Error indicators.
+Highest Prio on top
+
+Task                             | Comments |
+---------------------------------|----------|
+Error indicators                 | Most important part from usability viewpoint
+Syntax highlighting or C++ lexer | Improves usablility a lot, good support in QScintilla, it should be possible to modify an existing lexer with the OpenSCAD syntax
+Editor background color          | Goes along with highlighting and is needed for color schemes too
+Line Number at left margin       | Implemented, but needs some work to make the full line number visible, currently only the last digit is shown
+Current line background color    |
+Auto code completion             |
+Matching brace selection         |
+Text indentation                 |
+
