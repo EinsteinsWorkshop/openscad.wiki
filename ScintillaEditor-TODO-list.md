@@ -10,4 +10,4 @@ Current line background color    |
 Auto code completion             |
 Matching brace selection         |
 Text indentation                 |
-
+Key bindings                     | e.g. emacs style, vi style?
