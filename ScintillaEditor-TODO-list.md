@@ -11,3 +11,8 @@ Auto code completion             |
 Matching brace selection         |
 Text indentation                 |
 Key bindings                     | e.g. emacs style, vi style?
+
+What we could make configurable later, for now we use fixed value mentioned in parenthesis
+* Show line numbers (enabled)
+* Line wrap style (word)
+* Display wrap marker (end of line)
