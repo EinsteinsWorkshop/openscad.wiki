@@ -12,7 +12,7 @@
 * Different example/prototype code exists
 * Open discussion about how to fit the functionality into the language
 * Discussions indicate that this should be split into ```sweep()``` and ```loft()```, where the primary difference is that loft() offers morphing between different 2D shapes
-* Some user-space experiments: https://gist.github.com/kintel/4645e2c91eb02e577688
+* Some user-space experiments: https://github.com/openscad/list-comprehension-demos
 
 ### Github
 
