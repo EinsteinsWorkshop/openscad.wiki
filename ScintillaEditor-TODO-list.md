@@ -16,3 +16,7 @@ What we could make configurable later, for now we use fixed value mentioned in p
 * Show line numbers (enabled)
 * Line wrap style (word)
 * Display wrap marker (end of line)
+
+Additional ideas (e.g. from the Mailing list)
+* Support tabbed editing.
+* If a compile error is detected in an included library file, then open the library file in a tab, and highlight the line containing the error.
