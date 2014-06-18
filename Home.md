@@ -24,13 +24,7 @@ TODO: We should also create a development support wiki, discussing how to get st
 
 ### [[List and Array operations]]
 
-### Multi-color support (for 3D printing)
-
-* Make it easy to model and export multi-color designs.
-* Evaluate and export all colors in one operation
-* Export as AMF, obj, or some way of packing STL (look at how 3D slicer SW handles this)
-* Introduce a new module for specifying this (```material```?)
-* Make it possible to create multi-color models without having to create separate, explicit, separate geometries. This could be difficult - needs examples!
+### [[Multi-material support]]
 
 ## Geometry features
 ### Line and point geometries
