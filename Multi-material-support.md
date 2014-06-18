@@ -2,7 +2,7 @@
 
 (for 3D printing)
 
-* Make it easy to model and export multi-color designs.
+* Make it easy to model and export multi-material designs.
 * Evaluate and export all colors in one operation
 * Export as AMF, OBJ, or some way of packing STL (look at how 3D slicer SW handles this)
 * Introduce a new module for specifying material (```material```?)
