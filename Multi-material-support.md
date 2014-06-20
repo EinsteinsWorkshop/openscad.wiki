@@ -12,3 +12,7 @@
    * In case of difference, create a veneer with a defined thickness (to give similar results as you would with surface-based tools like POVRay)
    * In case of intersection and union, define a smart way of splitting object by e.g. defining an isosurface where the influence of each object is equal and creating separate objects on each side of that surface
    * Look into options for doing color mixing
+
+(MichaelAtOz)
+* Ask community what technology, they have/want supported. 
+   * e.g. Two colour/material FDM, higher end stuff like full colour sandstone at shapeways etc.
