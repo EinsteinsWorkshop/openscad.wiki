@@ -53,3 +53,9 @@
 * Morphology and mirror -> https://github.com/OskarLinde/scad-utils
   * By Oscar Linde
   * [BSD License]
+
+* relativity.scad: OpenSCAD library for size relative operations: 
+  * By Carl Davidson (http://www.thingiverse.com/16807/)'
+  * [CC-BY-SA]
+  * http://www.thingiverse.com/thing:349943
+  * https://github.com/davidson16807/relativity.scad
