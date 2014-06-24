@@ -1,7 +1,5 @@
 This is a list of ideas for relatively stand-alone development tasks which would be possible to tackle for new developers.
 
-See also [[Ideas:-GSoC-2014]]
-
 # Issue Handling
 
 There are a lot of open issues with very varying difficulty and time needed to solve.
