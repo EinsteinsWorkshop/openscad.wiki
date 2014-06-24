@@ -4,7 +4,19 @@ Original Proposal: http://brlcad.org/wiki/User:Shainasabarwal/Openscad_UI_Brushu
 
 ## Editor
 
+See also [[ScintillaEditor-TODO-list]]
+
+Further work
+* Improve syntax highlighting color scheme
+
 ## Toolbar
+
+First prototype is in place.
+Further work:
+* Icons: Multiple color schemes?
+* Split into two toolbars for Application actions and Viewer actions
+* Collect the viewpoint icons into a drop-down/combobox icon? (to save space)
+* Add Icons for Preview, Render, Throwntogether?
 
 ## Layout
 
