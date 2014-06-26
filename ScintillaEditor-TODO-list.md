@@ -13,6 +13,7 @@ Text indentation                 |
 Key bindings                     | e.g. emacs style, vi style?
 
 Issues / Things to check
+* https://github.com/openscad/openscad/issues/799 (just as reminder to close the issue)
 * https://github.com/openscad/openscad/issues/801
 
 What we could make configurable later, for now we use fixed value mentioned in parenthesis
