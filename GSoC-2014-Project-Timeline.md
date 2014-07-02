@@ -8,6 +8,7 @@ See also [[ScintillaEditor-TODO-list]]
 
 Further work
 * Improve syntax highlighting color scheme
+* Make it possible to switch editors at run-time (e.g. experimental feature)
 
 ## Toolbar
 
@@ -17,6 +18,10 @@ Further work:
 * Split into two toolbars for Application actions and Viewer actions
 * Collect the viewpoint icons into a drop-down/combobox icon? (to save space)
 * Add Icons for Preview, Render, Throwntogether?
+
+## Color schemes
+
+* Add some nice color schemes for preview/render (in test3dexport branch)
 
 ## Layout
 
