@@ -26,7 +26,7 @@ For example, `[1,&[2,3,4],5]` is equivalent to `[1,2,3,4,5]`,
 and `[&a,&b]` is equivalent to `append(a,b)`.
 
 ### In a List Comprehension
-The unwrap operator can be applied to the final expression in a list comprehension. This is an important feature that makes list comprehensions significantly more powerful.
+The unwrap operator can be applied to the final expression in a list comprehension. This makes list comprehensions significantly more powerful.
 
 Here is how the `append` function can be implemented as a library function:
 
