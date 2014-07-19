@@ -9,7 +9,7 @@ like to be able to do this.
 
 This is done by using `&` to mark the final parameter in a function definition. The final parameter matches zero or more positional parameters, which are placed in a list.
 
-`function f(a, b, &rest) = ...;`
+    function f(a, b, &rest) = ...;
 
 With this definition, `f(1,2,3,4,5)` is equivalent to `f(a=1,b=2,rest=[3,4,5])`.
 
@@ -18,11 +18,45 @@ Using the `&` operator, a list value can be unwrapped, and each element inserted
 
 Once again, this is intended as an advanced feature for library implementors. Consider that for generalized extrusion, we'd like to be able to pass functions as arguments to library functions. Let's assume that feature is available, and we have been passed a function `f` as an argument. We don't know how many arguments it takes (this can vary at each call), but we need to call it with an argument list `args`, which have also been passed to us. Here's how that is written:
 
-`function apply(f, &args) = f(&args);`
+    function apply(f, &args) = f(&args);
 
 ### In a List Literal
+The unwrap operator can be used within a list literal.
+For example, `[1,&[2,3,4],5]` is equivalent to `[1,2,3,4,5]`,
+and `[&a,&b]` is equivalent to `append(a,b)`.
 
 ### In a List Comprehension
+The unwrap operator can be applied to the final expression in a list comprehension. This is an important feature that makes list comprehensions significantly more powerful.
+
+Here is how the `append` function can be implemented as a library function:
+
+    function append(&args) = [for (a=args) &a];
+
+Here's a useful idiom for using unwrap in a list comprehension for constructing arguments to `polyhedron`. Look at the `vertices=` and `indices=` lines:
+
+    r = 10;
+    h = 20;
+    w = 2;
+    s = 2;
+    step = 4;
+    vertices = [for (a=[0:step:360]) &[
+      [r*cos(a), r*sin(a), 0],
+      [r*cos(a), r*sin(a), h + s*sin(a*6)],
+      [(r-w)*cos(a), (r-w)*sin(a), h + s*sin(a*6)],
+      [(r-w)*cos(a), (r-w)*sin(a), 0]
+    ]];
+    nv = 4*360/step;
+    indices = [for (a=[0:360/step]) &[
+      [(4*a+0)%nv, (4*a+1)%nv, (4*a+5)%nv, (4*a+4)%nv],
+      [(4*a+1)%nv, (4*a+2)%nv, (4*a+6)%nv, (4*a+5)%nv],
+      [(4*a+2)%nv, (4*a+3)%nv, (4*a+7)%nv, (4*a+6)%nv],
+      [(4*a+3)%nv, (4*a+0)%nv, (4*a+4)%nv, (4*a+7)%nv]]];
+    polyhedron(vertices, indices);
+
+Without the `&` operator, the two arguments to polyhedron would need to be flattened (one level of list containment removed) using an auxiliary function:
+
+    function flatten(list) = [ for (i = list, v = i) v ];
+    polyhedron(flatten(vertices), flatten(indices));
 
 ### In a Module Call
 
