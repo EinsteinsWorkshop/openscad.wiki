@@ -99,87 +99,27 @@ You can explicitly construct a group, to pass it as an argument or return it as 
     }
 
 #### Implicit Union
+If a group is passed as an argument to a primitive module (like a transformation) then it is converted to a shape by an implicit union.
+
 #### Examples
+Sometimes, you want to take a group like `children()`, and pass each member of the group as a separate argument to another module. There is no standard, consistent way to do this in OpenSCAD, although there are specific kludges that work for specific modules. For example, to get the effect of passing `children()` as the argument list to `intersection()`, you can use this:
 
-***
-`intersection` is a module that takes a list of shapes as an argument
-list, and returns a shape.
-  intersection()
-  {
-     shape1;
-     shape2;
-     shape3;
-  }
-The result is the intersection of all of the shapes in the argument
-list. If the argument list consists of just a single shape, then the
-result is that shape: no intersecting happens.
+    intersection_for(i = [0:$children-1]) { children(i); }
 
-Some shape expressions return a list of shapes (internally, this is
-called a 'group'). Here are two examples:
-      for (i=[0:9]) translate([i,i,i]) cube(2);
-returns a list or group containing 10 shapes.
-  children([0:$children-1]);
-returns a list or group containing $children shapes.
+I'm proposing to provide the `&` operator to unwrap a group. It's exactly like unwrapping a list in a function call. So the above example would be more directly written like this:
 
-If a shape-list (or group) expression is passed as an argument to a
-module, then it is passed as a single argument, which is implicitly
-unioned. For example,
-   intersection()
-   {
-      for (i=[0:9]) translate([i,i,i]) cube(2);
-      sphere(10);
-   }
-intersections the (union of the) shapes returned by the for loop with
-the sphere, and
-   intersection()
-   {
-      children([0:$children-1]);
-      sphere(10);
-   }
-returns the intersection of the (union of the) children with the sphere.
+    intersection() &children();
 
-Sometimes, you want to take a shape-list (or group), and 'unwrap' it,
-so that each element is presented as a separate argument to the module
-that you are calling. But there is no way to do this in OpenSCAD right
-now.
+And this means we no longer need the `intersection_for` module, because it can now be written like this:
 
-If we were to change the semantics so that shape-lists are
-automatically unwrapped, then we would break backward compatibility,
-because the perfectly legal example programs shown above would stop
-working.
+    intersection() &for(i=list) ...;
 
-In other programming languages, this problem is solved using a special
-operator, which unwraps a list expression into a sequence of arguments
-that are passed to a function. In Ruby and Python, this operator is
-called `*` and sometimes pronounced 'splat'. Say that a = [1,2,3].
-Then
-   f(*a)
-is equivalent to writing
-   f(1,2,3)
-In other languages (C++, Scheme and others), the operator is called
-'...' and pronounced 'ellipsis', and it's a postfix operator, not a
-prefix operator. It's written like this:
-   f(a...)
+We have considered the idea of automatically unwrapping groups whenever they appear as outer arguments in a module call, but that would break backward compatibility with perfectly reasonable programs like this:
 
-I would like to introduce an 'unwrap' operator into OpenSCAD. I'm not
-quite sure what syntax to use. The prefix '*' operator already means
-'ignore' when applied to a geometry expression in OpenSCAD, and a
-postfix '...' operator would be hard to see when applied to a large
-'for' loop within a geometry expression. I'd like to use a prefix
-operator, but we'll have to make it look different than in other
-languages.
-
-For the sake of discussion, let's provisionally call this operator
-'unwrap'. To solve Hagen's problem, we'd use:
-  module _intersection()
-    intersection()
-      unwrap children([0:$children-1]);
-
-Once we have an unwrap operator, we no longer need the
-intersection_for operation. You'll be able to write
-  intersection()
-     unwrap for(i = [0:9]) translate([i,i,i]) cube(2);
-instead.
+    intersection() {
+        children(); // implicitly unioned
+        sphere(10);
+    }
 
 ### Comparision to Other Languages
 In Python and Ruby, the unwrap operator is called `*`. But I am suggesting `&` instead, because `*` doesn't work in the context of a statement returning a shape. In that context, `*` already has the pre-existing meaning of "ignore the shape".
