@@ -1,4 +1,4 @@
-The unwrap operator, `&`, is used to unwrap a list object and add each item into an argument list, in a number of different contexts.
+The unwrap operator, `&`, is used to unwrap a list object and add each item into an argument list, in five different contexts.
 
 ### In a Function Definition
 We need a way to write functions that accept a variable number of positional arguments. This is an advanced feature that will be primarily
@@ -59,6 +59,16 @@ Without the `&` operator, the two arguments to polyhedron would need to be flatt
     polyhedron(flatten(vertices), flatten(indices));
 
 ### In a Module Call
+The `&` operator can be used to unwrap a group of shapes
+into a sequence of separate shape arguments,
+within the outer argument list of a module call.
+
+This needs further explanation, so I'll define my terminology and give examples showing why this is useful.
+
+#### Syntax of a Module Call
+#### Groups vs Shapes
+#### Implicit Union
+#### Examples
 
 ***
 `intersection` is a module that takes a list of shapes as an argument
