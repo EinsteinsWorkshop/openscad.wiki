@@ -66,7 +66,38 @@ within the outer argument list of a module call.
 This needs further explanation, so I'll define my terminology and give examples showing why this is useful.
 
 #### Syntax of a Module Call
+A module is a kind of function that takes shapes as arguments, and returns a shape as a result. Modules have two argument lists. The inner argument list is surrounded by parentheses, and the arguments are values. The outer argument list is surrounded by braces, and the arguments are shapes. For example, this is a module call:
+
+    my_module(1,2,3) {cube(3); square(2);}
+
+In the above example, the inner argument list has 3 arguments, and the outer argument list has 2 arguments.
+
+The syntax for module calls includes some handy abbreviations. If the outer argument list contains exactly one argument, then the braces can be omitted, like this:
+
+    my_module(1,2,3) cube(3);
+
+If the outer argument list contains zero arguments, then the `{}` representing the empty argument list can be replaced by a `;`, like this:
+
+    my_module(1,2,3);
+
 #### Groups vs Shapes
+A "group" is the OpenSCAD terminology for a list of shapes. A group can be passed as an argument to a module, and it can be returned as a result.
+
+Here are some examples of OpenSCAD shape expressions (aka "statements") that return groups.
+
+A `for` loop returns a group of `len(list)` shapes:
+
+    for (i=list) translate([i,i,i]) cube(2);
+
+`children()` returns the outer argument list of a module, as a group.
+
+You can explicitly construct a group, to pass it as an argument or return it as a result, using the `group` module:
+
+    group() {
+      cube(2);
+      translate([1,1,1,]) cube(2);
+    }
+
 #### Implicit Union
 #### Examples
 
