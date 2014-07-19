@@ -89,7 +89,7 @@ A `for` loop returns a group of `len(list)` shapes:
 
     for (i=list) translate([i,i,i]) cube(2);
 
-`children()` returns the outer argument list of a module, as a group.
+`children();` returns the outer argument list of a module, as a group.
 
 You can explicitly construct a group, to pass it as an argument or return it as a result, using the `group` module:
 
