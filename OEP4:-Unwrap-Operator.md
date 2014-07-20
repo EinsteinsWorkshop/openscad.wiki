@@ -4,7 +4,7 @@ This solves the following problems:
 * It provides a way to write functions with a variable number of positional parameters.
 * It provides a way to call a function with its parameter list specified by a list value, which will be needed once we can pass functions as arguments.
 * It generalizes list comprehensions so that the `flatten` function isn't necessary.
-* It provides a standard way to interpolate a group of shapes into a module's outer argument list, and allows us to deprecate `intersection_for`.
+* It provides a standard way to interpolate a group of shapes into a module's outer argument list, and allows us to deprecate `intersection_for` without breaking backward compatibility. So this is an alternative to the non-backward-compatible changes proposed by [[OEP2: Implicit Unions]].
 
 ### In a Function Definition
 We need a way to write functions that accept a variable number of positional arguments. This is an advanced feature that will be primarily
@@ -120,14 +120,16 @@ And this means we no longer need the `intersection_for` module, because it can n
 
     intersection() &for(i=list) ...;
 
-We have considered the idea of automatically unwrapping groups whenever they appear as outer arguments in a module call, but that would break backward compatibility with perfectly reasonable programs like this:
+In [[OEP2: Implicit Unions]], we consider the idea of automatically unwrapping groups whenever they appear as outer arguments in a module call, but that would break backward compatibility with perfectly reasonable programs like this:
 
     intersection() {
         children(); // implicitly unioned
         sphere(10);
     }
 
-### Comparision to Other Languages
+So this is an alternative to the parts of OEP2 that would break backward compatibility.
+
+### Comparison to Other Languages
 In Python and Ruby, the unwrap operator is called `*`. But I am suggesting `&` instead, because `*` doesn't work in the context of a statement returning a shape. In that context, `*` already has the pre-existing meaning of "ignore the shape".
 
 In Javascript, the `arguments` keyword returns a list of all arguments passed to a function. This mechanism could be used in OpenSCAD, but it would cause a problem.
