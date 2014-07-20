@@ -24,3 +24,7 @@ By passing a for loop directly to a CSG node, we can finally deprecate ```inters
 
 Suggested changes:
 http://piratepad.net/GtV1YXrakz
+
+# Counterproposal (OEP4)
+Cases 5-8 in the piratepad.net link above break backward compatibility.
+[[OEP4: Unwrap Operator]] suggests an alternative, for these specific cases, that preserves backwards compatibility.
