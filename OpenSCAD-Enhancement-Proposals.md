@@ -9,3 +9,4 @@ This is supposed to be better than a simple feature request in the issue tracker
 * [[OEP1: Generalized extrusion module]]
 * [[OEP2: Implicit Unions]]
 * [[OEP3: Function Values and Variable Scoping improvements]]
+* [[OEP Unwrap Operator]]
