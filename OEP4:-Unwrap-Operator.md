@@ -1,5 +1,11 @@
 The unwrap operator, `&`, is used to unwrap a list object and add each item into an argument list, in five different contexts.
 
+This solves the following problems:
+* It provides a way to write functions with a variable number of positional parameters.
+* It provides a way to call a function with its parameter list specified by a list value, which will be needed once we can pass functions as arguments.
+* It generalizes list comprehensions so that the `flatten` function isn't necessary.
+* It provides a standard way to interpolate a group of shapes into a module's outer argument list, and allows us to deprecate `intersection_for`.
+
 ### In a Function Definition
 We need a way to write functions that accept a variable number of positional arguments. This is an advanced feature that will be primarily
 used by people writing library functions. Right now, a variadic
