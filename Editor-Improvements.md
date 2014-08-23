@@ -2,6 +2,10 @@ Collection of ideas how to improve the new QScintilla based editor.
 
 ## regular expression find/replace
 
+Add popup search/replace screen with functionality similar to the Notepad++ one. The core functionality should be available via the QScintilla find function.
+
+[[images/notepad-plus-find-replace.jpg]]
+
 ## Bookmark
 
 allows session-dependent or persistent bookmarks for each code file
