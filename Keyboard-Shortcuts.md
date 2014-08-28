@@ -7,27 +7,22 @@
 * A - Alt
 * M - Ctrl on Mac (Windows/Meta key on others)
 
-## Function Keys
-
-|Fn   |Menu Shortcut|
-|-----|-------------|
-|F1*  ||
-|F2   |F_ile/S_ave#|
-|F3   |F_ile/R_eload#|
-|F4   |D_esign/R_eload and Preview|
-|F5   |D_esign/P_review|
-|F6   |D_esign/R_ender|
-|F7*  ||
-|F8*  ||
-|F9   |V_iew/Preview|
-|F10  |V_iew/Surfaces|
-|F11  |V_iew/Wireframe|
-|F12  |V_iew/Thrown Together|
-
-## Other Keys
+## Menu Shortcuts
 
 |Key|Modifier|Menu Entry|Notes|
 |---|--------|----------|-----|
+|F1*|        |||
+|F2 |        |F_ile/S_ave#||
+|F3 |        |F_ile/R_eload#||
+|F4 |        |D_esign/R_eload and Preview||
+|F5 |        |D_esign/P_review||
+|F6 |        |D_esign/R_ender||
+|F7*|        |||
+|F8*|        |||
+|F9 |        |V_iew/Preview||
+|F10|        |V_iew/Surfaces||
+|F11|        |V_iew/Wireframe||
+|F12|        |V_iew/Thrown Together||
 |+  |C       |E_dit/Zoom In||
 |-  |C       |E_dit/Zoom Out||
 |1  |C       |V_iew/Show Edges    ||
@@ -75,11 +70,102 @@
 |]  |C       |View/Zoom In||
 |[  |C       |View/Zoom Out||
 
+## Editor Shortcuts
+
+### Navigation Shortcuts
+
+Note: Navigation shortcuts + Shift will typically in addition extend the current selection to include the navigated text. **NB!** This doesn't work if there is a bound printable character on the upper-case key - on Mac, typically Cmd-Shift-/ == Cmd-? = Help Menu.
+
+|Key  |Modifier|Function|Notes|
+|---  |--------|--------|-----|
+|Left ||Char left||
+|Right||Char right||
+|Up   ||Line up|Visual line up|
+|Down ||Line down|Visual line down|
+|Home||VCHome|FIXME: First non-whitespace start of line?|
+|End||Line End||
+|Home|C|Doc start||
+|End|C|Doc end||
+|[    |C |Paragraph Up||
+|]    |C |Paragraph Down||
+|/    |C |Word left||
+|\    |C |Word right||
+
+### Function Shortcuts
+
+|Key  |Modifier|Function|Notes|
+|---  |--------|--------|-----|
+|Delete||||
+|Backspace||||
+|Insert||Toggle overwrite||
+|Insert|S|Paste||
+|Insert|C|Copy||
+|Tab||Tab|If the current selection is multi-line, tab each line|
+|Tab|Shift|Backtab|If the current selection is multi-line, backtab each line|
+|Return||||
+|Escape||Cancel|FIXME: Cancel what?|
+|1    |  |||
+|2    |  |||
+|3    |  |||
+|4    |  |||
+|5    |  |||
+|6    |  |||
+|7    |  |||
+|8    |  |||
+|9    |  |||
+|0    |  |||
+|A    |A |Select All||
+|B    |  |||
+|C    |C |Copy||
+|D    |C |Duplicate Selection||
+|E    |  |||
+|F    |  |||
+|G    |  |||
+|H    |  |||
+|I    |  |||
+|J    |  |||
+|K    |  |||
+|L    |C |Cut Line||
+|L    |CS|Delete Line||
+|M    |  |||
+|N    |  |||
+|O    |  |||
+|P    |  |||
+|Q    |  |||
+|R    |  |||
+|S    |  |||
+|T    |C |Transpose Line||
+|T    |CS|Copy Line||
+|U    |C |Lowercase selection||
+|U    |CS|Uppercase selection||
+|V    |C |Paste||
+|W    |  |||
+|X    |C |Cut||
+|Y    |C |Redo|!Mac|
+|Z    |C |Undo||
+|Z    |CS|Redo|Mac|
+
+
+**FIXME:**
+    {SCK_BACK,		SCI_NORM, 	SCI_DELETEBACK},
+    {SCK_BACK,		SCI_SHIFT, 	SCI_DELETEBACK},
+    {SCK_BACK,		SCI_CTRL, 	SCI_DELWORDLEFT},
+    {SCK_BACK, 		SCI_ALT,	SCI_UNDO},
+    {SCK_BACK,		SCI_CSHIFT,	SCI_DELLINELEFT},
+
+
+## Other Shortcuts
+
+* Console
+* Other windows
+* Text fields (animation, Search&Replace)
+
+## Notes
+
+* Standard OS shortcuts (Qt): http://qt-project.org/doc/qt-5/qkeysequence.html
+* Standard OS X shortcuts: http://support.apple.com/kb/HT1343?viewlocale=en_US&locale=en_US
 
 Other keys available?
 (space)
 ,./;'\`
 [above is missing keys as I'm not looking at a standard keyboard]
-
-
-
