@@ -93,6 +93,16 @@ Note: Shift-Alt manages rectangular selections
 |/    |C |Word left||
 |\    |C |Word right||
 
+**Mac-only navigation shortcuts:**
+|A    |M |Navigate Start of line|Mac|
+|B    |M |Navigate Char left|Mac|
+|E    |M |Navigate End of line|Mac|
+|F    |M |Navigate Char right|Mac|
+|L    |M |Scroll to center view on current line|Mac|
+|N    |M |Navigate Line Down|Mac|
+|P    |M |Navigate Line Up|Mac|
+|V    |M |Navigate Page down|Mac|
+
 ### Function Shortcuts
 
 |Key  |Modifier|Function|Notes|
@@ -124,25 +134,18 @@ Note: Shift-Alt manages rectangular selections
 |9    |  |||
 |0    |  |||
 |A    |C |Select All||
-|A    |M |Navigate Start of line|Mac|
-|B    |M |Navigate Char left|Mac|
 |C    |C |Copy selection||
 |D    |C |Duplicate Selection||
 |D    |M |Delete next char||
-|E    |M |Navigate End of line|Mac|
-|F    |M |Navigate Char right|Mac|
 |G    |  |||
 |H    |M |Delete previous char|Mac|
 |I    |  |||
 |J    |  |||
 |K    |M |Delete to end of line|Mac|
-|L    |M |Scroll to center view on current line|Mac|
 |L    |C |Cut Line||
 |L    |CS|Delete Line||
 |M    |  |||
-|N    |M |Navigate Line Down|Mac|
 |O    |  |||
-|P    |M |Navigate Line Up|Mac|
 |Q    |  |||
 |R    |  |||
 |S    |  |||
@@ -151,7 +154,6 @@ Note: Shift-Alt manages rectangular selections
 |U    |C |Lowercase selection||
 |U    |CS|Uppercase selection||
 |V    |C |Paste||
-|V    |M |Navigate Page down|Mac|
 |W    |  |||
 |X    |C |Cut selection||
 |Y    |C |Redo|!Mac|
