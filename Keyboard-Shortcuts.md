@@ -94,6 +94,9 @@ Note: Shift-Alt manages rectangular selections
 |\    |C |Word right||
 
 **Mac-only navigation shortcuts:**
+
+|Key  |Modifier|Function|Notes|
+|---  |--------|--------|-----|
 |A    |M |Navigate Start of line|Mac|
 |B    |M |Navigate Char left|Mac|
 |E    |M |Navigate End of line|Mac|
