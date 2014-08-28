@@ -10,5 +10,6 @@ Once student was accepted, Shaina Sabarwal.
 **BRL-CAD's GSoC page:** http://brlcad.org/wiki/Google_Summer_of_Code/2014
 
 Internal resources:
+* [[Editor-Comparison-for-integrating-with-OpenSCAD]]
 * [[GSoC-2014-Project-Timeline]]
 * [[ScintillaEditor-TODO-list]]
