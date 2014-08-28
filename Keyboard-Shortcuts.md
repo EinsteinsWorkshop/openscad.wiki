@@ -24,7 +24,7 @@
 |F11  |V_iew/Wireframe|
 |F12  |V_iew/Thrown Together|
 
-# Other Keys
+## Other Keys
 
 |Key|Modifier|Menu Entry|Notes|
 |---|--------|----------|-----|
