@@ -6,11 +6,7 @@ This is work in progress. Click the [Pages](_pages) tab to see all pages.
 * [[Google Summer of Code|Ideas:-GSoC-2014]]
 * [[Development HOWTO]]
 * [[Ideas for Development Tasks]]
-* Suggestion: [[OpenSCAD Enhancement Proposals]]
-
-TODO: We should create a page where we list ideas for larger development tasks. Each task should eventually get its own page, perhaps linked to a github issue. The tasks could be promoted into the suggested [[OpenSCAD Enhancement Proposals]] when/if they mature to that point.
-
-TODO: We should also create a development support wiki, discussing how to get started setting up a development environment on the various platforms, as well as ideas how to get started as a new developer.
+* [[OpenSCAD Enhancement Proposals]]
 
 # New Language Features
 
