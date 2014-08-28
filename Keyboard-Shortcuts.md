@@ -38,9 +38,8 @@
 |A  |C       |does Select A_ll, should add to menu||
 |B* ||||
 |C  |C       |E_dit/C_opy||
-|D  |C       |E_dit/Co_mment||
+|D  |C       |E_dit/Co_mment|Overridden by Scintilla|
 |D  |CS      |E_dit/Uncom_ment||
-|E  |C       |E_dit/Use selection for Find||
 |F  |C       |E_dit/Find...||
 |F  |CA      |E_dit/Find and Replace...|is different pattern to other keys, maybe should be CS-F?|
 |G  |C       |E_dit/Find Next||
@@ -59,7 +58,7 @@
 |R  |C       |F_ile/R_eload||
 |S  |C       |F_ile/S_ave||
 |S  |CS      |F_ile/Save A_s||
-|T  |C       |Paste Viewport Translation||
+|T  |C       |Paste Viewport Translation|Overridden by Scintilla|
 |U*||||
 |V  |C       |E_dit/P_aste||
 |W  |C       |F_ile/Close||
