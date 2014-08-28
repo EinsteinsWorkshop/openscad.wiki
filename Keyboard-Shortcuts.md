@@ -76,9 +76,11 @@
 
 Note: Navigation shortcuts + Shift will typically in addition extend the current selection to include the navigated text. **NB!** This doesn't work if there is a bound printable character on the upper-case key - on Mac, typically Cmd-Shift-/ == Cmd-? = Help Menu.
 
+Note: Shift-Alt manages rectangular selections
+
 |Key  |Modifier|Function|Notes|
 |---  |--------|--------|-----|
-|Left ||Char left||
+|Left ||Char left|FIXME: Arrow keys need more details|
 |Right||Char right||
 |Up   ||Line up|Visual line up|
 |Down ||Line down|Visual line down|
@@ -95,8 +97,13 @@ Note: Navigation shortcuts + Shift will typically in addition extend the current
 
 |Key  |Modifier|Function|Notes|
 |---  |--------|--------|-----|
-|Delete||||
-|Backspace||||
+|Delete||Delete next char||
+|Delete|C|Delete next word||
+|Delete|CS|Delete to end of line||
+|Backspace||Delete previous char||
+|Backspace|C|Delete previous word||
+|Backspace|CS|Delete to start of line||
+|Backspace|M|Undo||
 |Insert||Toggle overwrite||
 |Insert|S|Paste||
 |Insert|C|Copy||
@@ -104,6 +111,8 @@ Note: Navigation shortcuts + Shift will typically in addition extend the current
 |Tab|Shift|Backtab|If the current selection is multi-line, backtab each line|
 |Return||||
 |Escape||Cancel|FIXME: Cancel what?|
+|+    |C |Zoom In||
+|-    |C |Zoom Out||
 |1    |  |||
 |2    |  |||
 |3    |  |||
@@ -114,33 +123,37 @@ Note: Navigation shortcuts + Shift will typically in addition extend the current
 |8    |  |||
 |9    |  |||
 |0    |  |||
-|A    |A |Select All||
-|B    |  |||
-|C    |C |Copy||
+|A    |C |Select All||
+|A    |M |Navigate Start of line|Mac|
+|B    |M |Navigate Char left|Mac|
+|C    |C |Copy selection||
 |D    |C |Duplicate Selection||
-|E    |  |||
-|F    |  |||
+|D    |M |Delete next char||
+|E    |M |Navigate End of line|Mac|
+|F    |M |Navigate Char right|Mac|
 |G    |  |||
-|H    |  |||
+|H    |M |Delete previous char|Mac|
 |I    |  |||
 |J    |  |||
-|K    |  |||
+|K    |M |Delete to end of line|Mac|
+|L    |M |Scroll to center view on current line|Mac|
 |L    |C |Cut Line||
 |L    |CS|Delete Line||
 |M    |  |||
-|N    |  |||
+|N    |M |Navigate Line Down|Mac|
 |O    |  |||
-|P    |  |||
+|P    |M |Navigate Line Up|Mac|
 |Q    |  |||
 |R    |  |||
 |S    |  |||
-|T    |C |Transpose Line||
+|T    |C |Transpose current and previous line||
 |T    |CS|Copy Line||
 |U    |C |Lowercase selection||
 |U    |CS|Uppercase selection||
 |V    |C |Paste||
+|V    |M |Navigate Page down|Mac|
 |W    |  |||
-|X    |C |Cut||
+|X    |C |Cut selection||
 |Y    |C |Redo|!Mac|
 |Z    |C |Undo||
 |Z    |CS|Redo|Mac|
