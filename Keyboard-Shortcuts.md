@@ -65,7 +65,7 @@
 |X  |C       |E_dit/Cut_||
 |Y*||||
 |Z  |C       |E_dit/U_ndo||
-|Z  |CS      |E_dit/R_edo||
+|Z  |CS      |E_dit/R_edo|Overridden by Scintilla on some platforms|
 |]  |C       |View/Zoom In||
 |[  |C       |View/Zoom Out||
 
