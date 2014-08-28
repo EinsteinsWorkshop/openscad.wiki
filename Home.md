@@ -1,5 +1,5 @@
 Welcome to the OpenSCAD wiki!
-This is work in progress. Click the [Pages](_pages) tab to see all pages.
+This is work in progress. Feel free to contibute!
 
 # Overview
 
