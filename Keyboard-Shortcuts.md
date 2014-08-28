@@ -1,7 +1,13 @@
-Overview over OpenSCAD keyboard shortcuts and Mnemonics
+# Overview over OpenSCAD keyboard shortcuts and Mnemonics
 
 * (* means it'is available, depending if it has an Operating System reserved function)
 * (# means it's not shown on menu but in source code)
+* C - Ctrl (Cmd on Mac)
+* S - Shift
+* A - Alt
+* M - Ctrl on Mac (Windows/Meta key on others)
+
+## Function Keys
 
 |Fn   |Menu Shortcut|
 |-----|-------------|
@@ -18,11 +24,7 @@ Overview over OpenSCAD keyboard shortcuts and Mnemonics
 |F11  |V_iew/Wireframe|
 |F12  |V_iew/Thrown Together|
 
-* C - Ctrl (Cmd on Mac)
-* S - Shift
-* A - Alt
-* M - Ctrl on Mac (Windows/Meta key on others)
-
+# Other Keys
 
 |Key|Modifier|Menu Entry|Notes|
 |---|--------|----------|-----|
