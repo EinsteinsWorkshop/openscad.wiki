@@ -1,5 +1,5 @@
 Welcome to the OpenSCAD wiki!
-This is work in progress. Feel free to contibute!
+This is work in progress. Feel free to contribute!
 
 # Overview
 
