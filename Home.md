@@ -48,5 +48,3 @@ For import, see https://github.com/openscad/openscad/issues/351
 ## No implicit union
 
 See https://github.com/openscad/openscad/issues/350
-
-## [[Ideas:-GSoC-2014#wiki-opengl-framework]]
