@@ -35,7 +35,7 @@
 |8  |C       |V_iew/Front||
 |9  |C       |V_iew/Back||
 |0  |C       |V_iew/Diagonal||
-|A  |C       |does Select A_ll, should add to menu||
+|A  |C       |does Select A_ll|should add to menu|
 |B* ||||
 |C  |C       |E_dit/C_opy||
 |D  |C       |E_dit/Co_mment|Overridden by Scintilla|
