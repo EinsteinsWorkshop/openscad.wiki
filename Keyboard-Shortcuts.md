@@ -122,7 +122,7 @@ Note: Shift-Alt manages rectangular selections
 |Tab||Tab|If the current selection is multi-line, tab each line|
 |Tab|Shift|Backtab|If the current selection is multi-line, backtab each line|
 |Return||||
-|Escape||Cancel|FIXME: Cancel what?|
+|Escape||Cancel|FIXME: Cancel what? (typically closes dialogues)|
 |+    |C |Zoom In||
 |-    |C |Zoom Out||
 |1    |  |||
