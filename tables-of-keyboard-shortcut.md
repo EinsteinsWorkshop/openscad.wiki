@@ -1,5 +1,5 @@
 ## Scintilla Key Definitions
-(ask me, MichaelAtOz, if anyone wants a different sort order)
+(ask me, MichaelAtOz, if anyone wants a different sort order, currently order of source code)
 
 |Key – without #if defined(osx)|Key – with #if define(osx)|Altkey              |QSCICommand::Command : "desc"|
 |------------------------------|--------------------------|--------------------|--------------------------|
