@@ -34,7 +34,8 @@ Example models: ?
 
 * use command line to generate multiple results with different parameters
 
-```params = [
+```
+params = [
         [10, 20, 4],
         [12, 12, 2],
         [20, 15, 3],
@@ -47,11 +48,14 @@ module m(x, y, r) {
         }
 }
 
-m(params[idx][0], params[idx][1], params[idx][2]);```
+m(params[idx][0], params[idx][1], params[idx][2]);
+```
 
-```openscad -Didx=0 example.scad -o 0.stl
+```
+openscad -Didx=0 example.scad -o 0.stl
 openscad -Didx=1 example.scad -o 1.stl
-openscad -Didx=2 example.scad -o 2.stl```
+openscad -Didx=2 example.scad -o 2.stl
+```
 
 # Tips & Tricks
 * Ranges include start & end so it does not match the usual for (a = 0;a < 10;a++) pattern
