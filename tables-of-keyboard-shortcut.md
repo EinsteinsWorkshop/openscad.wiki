@@ -1,5 +1,6 @@
 ## Scintilla Key Definitions
 (Not the best format - don't update just yet, or ask me 1st MichaelAtOz)
+
 |Key – without #if defined(osx)|Key – with #if define(osx)|Altkey|NIL|desc|QSCICommand::Command|
 |------------------------------|--------------------------|------|---|----|--------------------|
 |Key_Down|Key_N + META|||"Move down one line"|LineDown|
