@@ -29,3 +29,14 @@ See testing.txt
 * Update documentation (wikibooks)
 * Update RELEASE_NOTES
 * Update cheatsheet
+
+# References
+
+## File Formats
+
+### AMF
+
+* Homepage: http://stl2.org/ (http://amf.wikispaces.com/)
+* Tutorial
+  * Part 1: http://online.liebertpub.com/doi/pdf/10.1089/3dp.2014.1500
+* Wikipedia: https://en.wikipedia.org/wiki/Additive_Manufacturing_File_Format
