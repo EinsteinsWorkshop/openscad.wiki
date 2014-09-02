@@ -115,7 +115,7 @@ Note: Shift-Alt manages rectangular selections
 |Backspace||Delete previous char||
 |Backspace|C|Delete previous word||
 |Backspace|CS|Delete to start of line||
-|Backspace|M|Undo||
+|Backspace|M|Undo|FIXME: Should not be undo on Mac, but delete previous word|
 |Insert||Toggle overwrite||
 |Insert|S|Paste||
 |Insert|C|Copy||
