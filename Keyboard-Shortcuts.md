@@ -53,7 +53,7 @@
 |M*||||
 |N  |C       |F_ile/N_ew||
 |O  |C       |F_ile/O_pen...||
-|P  |C       |V_iew/Center||
+|P  |C       ||Used to be View/Center, reserved for Print|
 |Q  |C       |F_ile/Q_uit||
 |R  |C       |F_ile/R_eload||
 |S  |C       |F_ile/S_ave||
