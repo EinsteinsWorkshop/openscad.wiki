@@ -104,6 +104,11 @@ Note: Shift-Alt manages rectangular selections
 |N    |M |Navigate Line Down|Mac|
 |P    |M |Navigate Line Up|Mac|
 |V    |M |Navigate Page down|Mac|
+|Backspace|Fn |Delete|works for all other Delete key combos as well|
+|Left|Fn |||
+|Right|Fn |||
+|Up|Fn |||
+|Down|Fn |||
 
 ### Function Shortcuts
 
