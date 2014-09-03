@@ -156,7 +156,7 @@ Note: Shift-Alt manages rectangular selections
 |Q    |  |||
 |R    |  |||
 |S    |  |||
-|T    |C |Transpose current and previous line||
+|T    |C |||
 |T    |CS|Copy Line||
 |U    |C |Lowercase selection||
 |U    |CS|Uppercase selection||
