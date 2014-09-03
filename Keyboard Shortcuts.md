@@ -191,6 +191,13 @@ Note: Shift-Alt manages rectangular selections
 
 QScintilla hijacks all keyboard bindings, so any key bound both by QScintilla and the global menus will be shadowed by scintilla.
 
+Event configuration:
+
+1. Default keymap is created: MapDefault in KeyMap.cpp:81
+2. Ctrl-\[a-z\] (Mac: Cmd-[a-z]) is disabled (qscicommandset.cpp:869)
+3. Add key bindings from cmd_table in qscicommandset.cpp:55
+
+
 Event handling:
 * QScintilla events are first handled in QsciScintilla::event(QEvent *e) (qscintilla.cpp:4129)
   -> this code overrides any global menu shortcuts if they're bound by qscintilla
