@@ -104,14 +104,14 @@ Note: Shift-Alt manages rectangular selections
 |N    |M |Navigate Line Down|Mac|
 |P    |M |Navigate Line Up|Mac|
 |V    |M |Navigate Page down|Mac|
-|D    |M |Delete next char||
+|D    |M |Delete next char|Mac|
 |H    |M |Delete previous char|Mac|
 |K    |M |Delete to end of line|Mac|
-|Backspace|Fn |Delete key||
-|Left |Fn |Home key||
-|Right|Fn |End key||
-|Up   |Fn |Page Up key||
-|Down |Fn |Page Down key||
+|Backspace|Fn |Delete key|Mac|
+|Left |Fn |Home key|Mac|
+|Right|Fn |End key|Mac|
+|Up   |Fn |Page Up key|Mac|
+|Down |Fn |Page Down key|Mac|
 
 ### Function Shortcuts
 
