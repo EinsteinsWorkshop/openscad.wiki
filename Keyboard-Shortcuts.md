@@ -187,7 +187,16 @@ Note: Shift-Alt manages rectangular selections
 * Standard OS shortcuts (Qt): http://qt-project.org/doc/qt-5/qkeysequence.html
 * Standard OS X shortcuts: http://support.apple.com/kb/HT1343?viewlocale=en_US&locale=en_US
 
-Other keys available?
-(space)
-,./;'\`
-[above is missing keys as I'm not looking at a standard keyboard]
+## QScintilla Notes
+
+QScintilla hijacks all keyboard bindings, so any key bound both by QScintilla and the global menus will be shadowed by scintilla.
+
+Event handling:
+* QScintilla events are first handled in QsciScintilla::event(QEvent *e) (qscintilla.cpp:4129)
+  -> this code overrides any global menu shortcuts if they're bound by qscintilla
+* QScintilla events are handled in QsciScintillaBase::keyPressEvent(QKeyEvent *e) (qscintillabase.cpp:376)
+  -> this triggers the actual qscintilla operation
+* If event is not consumed, it bubbles up the event handler (widget) hierarchy
+
+
+
