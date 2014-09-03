@@ -165,7 +165,7 @@ Note: Shift-Alt manages rectangular selections
 |X    |C |Cut selection||
 |Y    |C |Redo|!Mac|
 |Z    |C |Undo||
-|Z    |CS|Redo|Mac|
+|Z    |CS|Redo||
 
 
 **FIXME:**
