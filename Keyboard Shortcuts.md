@@ -104,6 +104,9 @@ Note: Shift-Alt manages rectangular selections
 |N    |M |Navigate Line Down|Mac|
 |P    |M |Navigate Line Up|Mac|
 |V    |M |Navigate Page down|Mac|
+|D    |M |Delete next char||
+|H    |M |Delete previous char|Mac|
+|K    |M |Delete to end of line|Mac|
 |Backspace|Fn |Delete key||
 |Left |Fn |Home key||
 |Right|Fn |End key||
@@ -143,12 +146,9 @@ Note: Shift-Alt manages rectangular selections
 |A    |C |Select All||
 |C    |C |Copy selection||
 |D    |C |Duplicate Selection||
-|D    |M |Delete next char||
 |G    |  |||
-|H    |M |Delete previous char|Mac|
 |I    |  |||
 |J    |  |||
-|K    |M |Delete to end of line|Mac|
 |L    |C |Cut Line||
 |L    |CS|Delete Line||
 |M    |  |||
