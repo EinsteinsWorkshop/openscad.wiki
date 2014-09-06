@@ -10,6 +10,8 @@ This is a list of ideas for relatively stand-alone development tasks which would
 
 * [[Project: Improve OpenGL rendering]]
 
+* [[Project: Survey of CSG algorithms]]
+
 # Issue Handling
 
 There are a lot of open issues with very varying difficulty and time needed to solve.
