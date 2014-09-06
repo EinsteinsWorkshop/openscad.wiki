@@ -4,6 +4,8 @@ This is a list of ideas for relatively stand-alone development tasks which would
 
 # [[Project: Form based script parameterization]]
 
+# [[Project: Improve DXF import/Export]]
+
 # Issue Handling
 
 There are a lot of open issues with very varying difficulty and time needed to solve.
@@ -41,14 +43,6 @@ While at it, improvements could include
 * Add literal increment/decrement via keyboard shortcut and key-modified scrollwheel.
 
 Difficulty: Relatively easy - especially if there is already Qt experience.
-
-# Improve DXF import
-
-We're importing DXF manually and don't support things like curves/splines.
-To remedy this, we should replace the DXF imported by e.g. libdxfrw or DxfLib from RibbonSoft.
-The DXF import is limited to a single class in OpenSCAD and the changes can probably be made with minimal impact for the rest of the source code.
-
-Difficulty: Pretty easy.
 
 # OpenGL framework
 
