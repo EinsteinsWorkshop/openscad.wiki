@@ -6,13 +6,16 @@ OpenSCAD uses a scripting language to describe 3D models. The scripts can be par
 
 There are already some implementations that provide a similar functionality but those do not integrate with OpenSCAD and are not fully Open Source (e.g. Thingiverse Customizer, Sculpteo Customizer). Also it's preferred to use a more general and clearly defined way to specify the needed meta data than using comments inside the script.
 
-Topics that need to be solved:
+Topics that need to be solved
 * Clarify the list of use cases that can be solved with form based parameter input
 * Collect types and properties/restrictions of the various parameters needed
 * Define an official way of specifying these parameters
 * Write a dynamic GUI in OpenSCAD similar to the two existing solutions (this could be done in C++, Qt-JavaScript, or pure HTML using a web view)
 
 ## Expected Outcome
+
+* Specification of meta data definition
+* Prototype Implementation using the meta data to create a dynamic GUI
 
 ## Project Properties
 
