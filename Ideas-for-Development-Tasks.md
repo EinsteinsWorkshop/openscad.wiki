@@ -1,5 +1,9 @@
 This is a list of ideas for relatively stand-alone development tasks which would be possible to tackle for new developers.
 
+# [[Project: Multi threaded geometry rendering]]
+
+# [[Project: Form based script parameterization]]
+
 # Issue Handling
 
 There are a lot of open issues with very varying difficulty and time needed to solve.
@@ -25,18 +29,6 @@ This includes basic language features, function implementations, and probably so
 A preliminary list of missing tests is maintained at the bottom of https://github.com/openscad/openscad/blob/master/doc/TODO.txt
 
 Difficulty: Easy to get started (no C++ needed), next level would cmake/ctest/python to handle the test framework
-
-# Thingiverse Customizer and Sculpteo customizer support
-
-Both the Thingiverse Customizer and the customizer on sculpteo.com uses OpenSCAD to provide customization front-ends to customers. They do this by adding comments to the OpenSCAD file describing parameters, and automatically generate web GUIs for editing the model parameters.
-
-We want two things:
-* An official way of specifying these parameters (could be based on one or both of the existing approaches)
-* Write a dynamic GUI in OpenSCAD giving an equivalent GUI to the two existing solutions (this could be done in Qt-JavaScript, or pure html using a web view)
-
-Note that Thingiverse Customizer is probably based on CloudSCAD (https://github.com/tbuser/cloudscad), so we can take some ideas from there.
-
-Difficulty: Easy-to-Medium. Qt-knowledge is a plus.
 
 # User interface brushup
 
@@ -74,8 +66,6 @@ Further functionality which could be enabled by this:
 OpenSCAD caches intermediate results in memory (polygon meshes and CGAL objects). The cache keys are hashes on the evaluated CSG trees themselves. We'd like to implement a file-based cache which is persistant over time, as well as having the potential of being shared between users (by making it available online).
 
 Difficulty: Medium. Caches are relatively well handled internally, so a similar interface could be used.
-
-# [[Project: Multi threaded geometry rendering]]
 
 # Web front-end
 
