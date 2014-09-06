@@ -36,6 +36,8 @@ See testing.txt
 
 ### STL
 
+StereoLithography file format.
+
 #### Status
 
 **Import:** Supported
@@ -49,6 +51,8 @@ See testing.txt
 
 ### AMF
 
+ASTM Additive Manufacturing File Format (AMF) - developed by ASTM Committee F42 on Additive Manufacturing Technologies.
+
 #### Status
 
 **Import:** WIP - https://github.com/openscad/openscad/pull/836
@@ -61,3 +65,18 @@ See testing.txt
 * Tutorial
   * Part 1: http://online.liebertpub.com/doi/pdf/10.1089/3dp.2014.1500
 * Wikipedia: https://en.wikipedia.org/wiki/Additive_Manufacturing_File_Format
+
+### glTF
+
+glTF is the runtime asset format for WebGL, OpenGL ES, and OpenGL. This is quite new and not finalized but interestingly supported by LibreOffice 4.3, so it might be interesting to support that as export format - This is also supposed to support animation, maybe even OpenSCAD animations could be exported?
+
+#### Status
+
+**Import:** Not supported
+
+**Export:** Not supported
+
+#### Links
+
+* Homepage: http://gltf.gl/
+* Specification: https://github.com/KhronosGroup/glTF
