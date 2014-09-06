@@ -1,10 +1,12 @@
 This is a list of ideas for relatively stand-alone development tasks which would be possible to tackle for new developers.
 
-# [[Project: Multi threaded geometry rendering]]
+# The "big" projects
 
-# [[Project: Form based script parameterization]]
+* [[Project: Multi threaded geometry rendering]]
 
-# [[Project: Improve DXF import/Export]]
+* [[Project: Form based script parameterization]]
+
+* [[Project: Improve DXF import and export]]
 
 # Issue Handling
 
