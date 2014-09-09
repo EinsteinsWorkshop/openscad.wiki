@@ -1,0 +1,28 @@
+## Outline
+
+The current rendering infrastructure is scattered around with various bits partially belonging to external packages (CGAL, OpenCSG). Also, we're currently using immediate-mode OpenGL in some places. This is suspected to degrade rendering performance of large models.
+
+## Details
+
+The existing code should be refactored and rewritten, preferably by implementing or using an existing rendering/scenegraph framework. In addition to better OpenGL support and performance, the new code should ensure compatibility with GLES2.
+Supporting GLES2 opens up much more possibilities like WebGL and native support for ARM Linux platforms that usually only provide GLES2 implementation.
+
+## Project Properties
+
+### Skills
+
+* Programming language is C++
+* Knowledge of OpenGL / GLES
+* Readiness to refactor code
+
+### Difficulty
+
+Medium
+
+## Additional information
+
+Further functionality which could be enabled by this:
+
+* GUI object inspection (e.g. highlight bbox, size of imported STLs)
+* Pick object in 3D window and highlighting in the code
+* Pick object in the code and highlight in the 3D window
