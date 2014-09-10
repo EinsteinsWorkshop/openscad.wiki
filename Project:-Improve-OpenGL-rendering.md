@@ -28,10 +28,10 @@ Medium
 
 ### Related issues on Github
 
-* Improve GUI responsiveness for complex objects in preview mode [#418](https://github.com/openscad/openscad/issues/803)
-* Display of 2-dim objects (#362)
-* build problems with libgles2 (#292)
-* Progressive display of rendered components (#64)
+* Improve GUI responsiveness for complex objects in preview mode [#418](https://github.com/openscad/openscad/issues/418)
+* Display of 2-dim objects [#362](https://github.com/openscad/openscad/issues/362)
+* build problems with libgles2 [#292](https://github.com/openscad/openscad/issues/292)
+* Progressive display of rendered components [#64](https://github.com/openscad/openscad/issues/64)
 
 ### Further functionality which could be enabled by this
 
