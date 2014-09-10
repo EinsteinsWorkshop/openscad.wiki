@@ -7,12 +7,17 @@ The current rendering infrastructure is scattered around with various bits parti
 The existing code should be refactored and rewritten, preferably by implementing or using an existing rendering/scenegraph framework. In addition to better OpenGL support and performance, the new code should ensure compatibility with GLES2.
 Supporting GLES2 opens up much more possibilities like WebGL and native support for ARM Linux platforms that usually only provide GLES2 implementation.
 
+## Expected Outcome
+
+* Better support and better responsiveness for bigger models
+* Optional: Support for ARM platforms using GLES2 (e.g. Raspberry Pi)
+
 ## Project Properties
 
 ### Skills
 
 * Programming language is C++
-* Knowledge of OpenGL / GLES
+* Knowledge of OpenGL and GLES v2
 * Readiness to refactor code
 
 ### Difficulty
