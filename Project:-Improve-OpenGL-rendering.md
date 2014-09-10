@@ -26,7 +26,14 @@ Medium
 
 ## Additional information
 
-Further functionality which could be enabled by this:
+### Related issues on Github
+
+* Improve GUI responsiveness for complex objects in preview mode (#418)
+* Display of 2-dim objects (#362)
+* build problems with libgles2 (#292)
+* Progressive display of rendered components (#64)
+
+### Further functionality which could be enabled by this
 
 * GUI object inspection (e.g. highlight bbox, size of imported STLs)
 * Pick object in 3D window and highlighting in the code
