@@ -22,12 +22,13 @@ Supporting GLES2 opens up much more possibilities like WebGL and native support 
 
 ### Difficulty
 
-Medium
+High
 
 ## Additional information
 
 ### Related issues on Github
 
+* Speed up OpenGL 3d mesh drawing significantly by batching whole polyheda [#675](https://github.com/openscad/openscad/issues/675)
 * Improve GUI responsiveness for complex objects in preview mode [#418](https://github.com/openscad/openscad/issues/418)
 * Display of 2-dim objects [#362](https://github.com/openscad/openscad/issues/362)
 * build problems with libgles2 [#292](https://github.com/openscad/openscad/issues/292)
