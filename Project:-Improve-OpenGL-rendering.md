@@ -9,6 +9,7 @@ Supporting GLES2 opens up much more possibilities like WebGL and native support 
 
 ## Expected Outcome
 
+* Cleaner rendering code
 * Better support and better responsiveness for bigger models
 * Optional: Support for ARM platforms using GLES2 (e.g. Raspberry Pi)
 
