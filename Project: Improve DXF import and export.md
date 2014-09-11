@@ -19,7 +19,8 @@ Topics that need to be solved
 
 ## Expected Outcome
 
-OpenSCAD supports reading of 2D-DXF, ideally also 3D-DXF, files exported by other programs (e.g. Inkscape) without special preparation before the export (e.g. convert curves to straight lines).
+* OpenSCAD supports reading of 2D DXF files exported by other programs (e.g. Inkscape) without special preparation before the export (e.g. convert curves to straight lines)
+* Optional: Support for reading and writing 3D DXF
 
 ## Project Properties
 
