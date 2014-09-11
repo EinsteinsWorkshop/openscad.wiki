@@ -6,7 +6,7 @@ Currently OpenSCAD uses it's own limited parser to read DXF files (2D-only) whic
 
 The main focus for the change is the import of DXF files as the import currently fails to read various categories of DXF files exported by other tools. Right now a complex preparation is needed to ensure drawings created in programs like Inkscape can be imported correctly in OpenSCAD. Using an existing external library with complete DXF support should make the process much easier.
 
-Importing more complex drawings will need some integration with OpenSCAD features like the $fn/$fa/$fs values that define how curves are converted into the internal polygon/mesh data structures.
+Importing more complex drawings will need some integration with OpenSCAD features, e.g. the handling of [$fn/$fa/$fs](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Other_Language_Features#.24fa.2C_.24fs_and_.24fn) variables that define how curves are converted into the internal polygon/mesh data structures.
 
 As the libraries normally support writing DXF files, the export might be changed to use the library too. This is not highly critical as the export is based on a known set of internal data structures. In case the library supports 3D DXF files, it would be nice to add support for that.
 
