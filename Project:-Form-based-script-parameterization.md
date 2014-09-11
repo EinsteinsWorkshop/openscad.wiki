@@ -14,7 +14,7 @@ Topics that need to be solved
 
 ## Expected Outcome
 
-* Specification of meta data definition
+* Specification document for the meta data definition
 * Prototype Implementation using the meta data to create a dynamic GUI
 
 ## Project Properties
