@@ -20,8 +20,20 @@ There is a large number of papers about the topic of CSG and related algorithms.
 
 ### Skills
 
+* Programming language is C++
+* Good understanding of computational geometry
+* Ability to read and understand research papers
+
 ### Difficulty
 
-Medium
+Medium to Hard
 
 ## Additional information
+
+* https://code.google.com/p/carve
+* http://www.plasm.net
+* http://www.gilbertbernstein.com/project_boolean.html
+* http://www.en.pms.ifi.lmu.de/publications/diplomarbeiten/Sebastian.Steuer/DA_Sebastian.Steuer.pdf
+* http://liris.cnrs.fr/mepp/
+* http://liris.cnrs.fr/Documents/Liris-4883.pdf
+
