@@ -21,6 +21,11 @@ Primitives and subtrees are also cached to avoid recalculating already processed
 * Misc infrastructure (e.g. echo and I/O) needs to be evaluated in terms of thread-safeness.
 * The state of thread-safeness of Clipper is unknown
 
+## Expected Outcome
+
+* Support for multi-threaded evaluation, possibly with some limitations to handle non-thread-safe library calls
+* Thread safe cache infrastructure
+
 ## Project Properties
 
 ### Skills
