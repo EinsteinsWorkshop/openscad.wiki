@@ -18,7 +18,7 @@ Supporting GLES2 opens up much more possibilities like WebGL and native support 
 
 * Programming language is C++
 * Knowledge of OpenGL and GLES v2
-* Readiness to refactor code
+* Ability to read and readiness to refactor existing code
 
 ### Difficulty
 
