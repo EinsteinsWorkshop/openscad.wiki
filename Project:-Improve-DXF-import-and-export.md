@@ -8,7 +8,7 @@ The main focus for the change is the import of DXF files as the import currently
 
 Importing more complex drawings will need some integration with OpenSCAD features, e.g. the handling of [$fn/$fa/$fs](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Other_Language_Features#.24fa.2C_.24fs_and_.24fn) variables that define how curves are converted into the internal polygon/mesh data structures.
 
-As the libraries normally support writing DXF files, the export might be changed to use the library too. This is not highly critical as the export is based on a known set of internal data structures. In case the library supports 3D DXF files, it would be nice to add support for that.
+As the libraries normally support both reading and writing of DXF files, the export could be changed to use the selected library too. This is not highly critical as the export is based on a known set of internal data structures but would help to unify the code base. In case the library supports 3D DXF files, it would be nice to add support for that.
 
 Topics that need to be solved
 * Research options of usable libraries
