@@ -28,7 +28,8 @@ Topics that need to be solved
 
 * Programming language is C++
 * Understand and use APIs from external libraries
-* Integrate new libraries into the build system
+* Integrate new libraries into the build system for the 3 supported platforms
+* Add test cases with files using the new features to allow regression testing
 
 ### Difficulty
 
