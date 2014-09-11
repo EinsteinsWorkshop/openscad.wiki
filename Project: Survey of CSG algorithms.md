@@ -21,12 +21,14 @@ There is a large number of papers about the topic of CSG and related algorithms.
 ### Skills
 
 * Programming language is C++
+* Admiration for math and algorithms
 * Good understanding of computational geometry
 * Ability to read and understand research papers
+* Systematic strategy to collect and organize information
 
 ### Difficulty
 
-Medium to Hard
+Medium to High
 
 ## Additional information
 
