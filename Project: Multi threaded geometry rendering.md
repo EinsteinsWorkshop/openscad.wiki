@@ -28,6 +28,7 @@ Primitives and subtrees are also cached to avoid recalculating already processed
 * Programming language is C++
 * Good understanding of multi-threading
 * Ability and motivation to debug difficult problems
+* Refactoring of existing code (in collaboration with core devs) may be necessary
 
 ### Difficulty
 
