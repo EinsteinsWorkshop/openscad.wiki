@@ -28,6 +28,8 @@ Example models:
 ### Rotate extrude
 Example models: ?
 
+Funnel: http://forum.openscad.org/Best-way-to-draw-a-funnel-td9741.html#a9752
+
 # Advanced examples
 
 * construction of a gearbox
