@@ -5,6 +5,11 @@
   * [LGPLv2.1]
   * http://jreinhardt.github.io/BOLTS/
 
+* local library: Local coordinate system helpers
+  * by Johannes Reinhardt
+  * [MIT]
+  * https://github.com/jreinhardt/local-scad
+
 * OpenSCAD library for nuts and bolts
   * by Johannes Kneer (https://github.com/JohK)
   * [GPL]
