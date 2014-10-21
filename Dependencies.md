@@ -6,7 +6,7 @@ Package | Version for OpenSCAD | Version for OpenSCAD-asm.js | More info
 Qt4 | (4.4 - 5.3) | ? |
 QScintilla2 | (2.7) | ? |
 CGAL | (3.6 - 4.4) | ? |
-GMP | (5.x) | ? | Maybe use https://github.com/kripken/gmp.js
+GMP | (5.x) | ? | Maybe use https://github.com/EinsteinsWorkshop/gmp.js
 MPFR | (3.x) | ? |
 cmake | (2.8, required by CGAL and the test framework) | ? |
 boost | (1.35 - 1.55) | ? |
